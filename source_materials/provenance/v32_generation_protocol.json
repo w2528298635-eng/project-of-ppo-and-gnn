@@ -1,0 +1,46 @@
+{
+  "admission": "only route and complete-day 720 constructive-witness checks; no model score",
+  "base_intensity": "1.0 except 100/high_load=0.5; lower frozen doses only when the 720 witness requires them",
+  "builder_sha256": "09f89ba12146638544abc739c820b0494b80d22192195dcf05e0518307086cbc",
+  "observed_route_matrices_preserved": true,
+  "order_count_and_processing_durations_preserved": true,
+  "payload_basis": "synthetic stress transform of historical assigned-vehicle tonnage proxy; not a measured load requirement",
+  "promotion_fractions": {
+    "叉车": 0.15,
+    "牵引车": 0.08,
+    "货车": 0.15
+  },
+  "service_time_basis": "preserved from source templates and synthetic V3 handling ranges",
+  "source_old_test_used": false,
+  "source_provenance": {
+    "fleet_source_sha256": "d1dff923827346404028379da76980e4e44560953e1fffd7862d89f3b8174fc1",
+    "node_source_sha256": "a6d65b78bf1fe2eb84da9095397b469933aa5c1f0aa3179b3e3f6550c5a1a9ad",
+    "old_test_day_contents_read": false,
+    "road_source_sha256": "6432cfd51c509b8780e44be85e3e6ecc97f350c433ad396c5b40f5d8b0d677cc",
+    "route_observations": 2384000,
+    "sealed_manifest_sha256": "5e243ad14a5c24975ad94c44a4ccb810d006f1c9dbaa9c6d2d2ae3c381efe882",
+    "sealed_train_days": 300,
+    "train_fleet_count": 16,
+    "train_template_count": 672
+  },
+  "source_v31_manifest_sha256": "e27c1107a14339c82bddf85a77ee5c0df768f8401ce38e5202f7f5730d3a53a0",
+  "test_seed": 2026111314,
+  "transform_seed": 2026111301,
+  "transform_sha256": "703804fef5bc0b41c4eea2e8d7aceeb5233abe878facfdb33fad194354364ee5",
+  "transform_version": "capacity_deadline_v1",
+  "urgent_slack_ranges_min": {
+    "high_load": [
+      25.0,
+      70.0
+    ],
+    "regular": [
+      25.0,
+      70.0
+    ],
+    "urgent": [
+      15.0,
+      60.0
+    ]
+  },
+  "version": "day-v32-capacity-deadline-20261113"
+}

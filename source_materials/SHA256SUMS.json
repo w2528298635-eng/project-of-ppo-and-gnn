@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "hash": "sha256",
+  "files": {
+    "provenance/template_pools_v3.json": {
+      "bytes": 22927,
+      "sha256": "fd4729f759d4a51c33288be6571fbdf68c34df1c3ac681fc116c403809ad0ffc"
+    },
+    "provenance/train_fleet_audit.json": {
+      "bytes": 2398,
+      "sha256": "6b39485ea07d4c44bd5f70fb6f7b7252a5a471de5c96591fbbba45c5a67d4aae"
+    },
+    "provenance/v2_precheck.json": {
+      "bytes": 10023,
+      "sha256": "67d36129bdec319bf2080e8f756601178adc0e73d83491359b6584e14f658a08"
+    },
+    "provenance/v32_generation_protocol.json": {
+      "bytes": 1894,
+      "sha256": "33feb6c0610ba8c1a8cafb43f84a0276d696f63c4b9d7f71e7aa4930ce3eebba"
+    },
+    "provenance/v3_pilot_protocol.json": {
+      "bytes": 2571,
+      "sha256": "d156b140a5caaca15633eead9454602b5fdf5082801648217844b9f352dbd279"
+    },
+    "raw_dispatch/车辆分派记录10月.xls": {
+      "bytes": 8988160,
+      "sha256": "e8b8baba543fd8bc117e09bac699f504084ce1cc68df518ba58991ad12dbbbe5"
+    },
+    "raw_dispatch/车辆分派记录11月.xls": {
+      "bytes": 9710080,
+      "sha256": "336a13acca271e0f8a27a7d348a80aaa461dfc5dee96627c3c228331623f2088"
+    },
+    "raw_dispatch/车辆分派记录12月.xls": {
+      "bytes": 9559552,
+      "sha256": "d85ed3ebc4228c2a577584821c83942d1b4b76922a532dd74ef4332b53276af8"
+    },
+    "README.md": {
+      "bytes": 1742,
+      "sha256": "d909cd3885665bc188c2c82c5fdd4c647a66ee4fbcd0dc91d657e46f45975a7e"
+    },
+    "templates/orders_joint_library_v2.jsonl": {
+      "bytes": 396243,
+      "sha256": "36a6591589ec7527243a8a19b83c109488e330b21ca7699ffbad713645f3d332"
+    },
+    "templates/orders_v32_train_used.json": {
+      "bytes": 324481,
+      "sha256": "4c99b441eb91ad833d8ad8c04d5b6e9b12081629008a6bc7db64dab10889cd15"
+    },
+    "templates/vehicles_master_processed.csv": {
+      "bytes": 3683,
+      "sha256": "d1dff923827346404028379da76980e4e44560953e1fffd7862d89f3b8174fc1"
+    },
+    "templates/vehicles_v32_train_pool.csv": {
+      "bytes": 1049,
+      "sha256": "8c925bc3b2015bb89a61e647243cce1e6f44db7e02db614cd1e8d5d84153acb6"
+    },
+    "订单构建思路.md": {
+      "bytes": 3307,
+      "sha256": "0df60110fda46139d61e765135de71787e257c73c99ad1a470143f8e908f1ac9"
+    },
+    "车辆构建思路.md": {
+      "bytes": 3439,
+      "sha256": "f5cd4b217e6e302bcea6054493c80174f676278cac836dad116d0a5297cd8c35"
+    }
+  }
+}

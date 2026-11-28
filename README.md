@@ -12,6 +12,8 @@
 - [材料清单](reproduction/CONTENTS.json)
 - [逐文件 SHA-256](reproduction/SHA256SUMS.json)
 
+2026-11-29 新增：[原始外高桥 10—12 月分派记录、订单/车辆模板及两份构建说明](source_materials/README.md)。该补充只在当前仓库中，旧版完整复现 ZIP 未改动。
+
 ## 下载完整材料
 
 **直接下载：[完整复现材料 ZIP（约 417 MB）](https://github.com/w2528298635-eng/project-of-ppo-and-gnn/releases/download/reproduction-2026-11-28/project-of-ppo-and-gnn.zip)**

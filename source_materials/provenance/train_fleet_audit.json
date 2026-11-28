@@ -1,0 +1,88 @@
+{
+  "audit_date": "2026-11-29",
+  "scope": "Only V3.2 TRAIN instance payloads; no model execution",
+  "test_payloads_read": false,
+  "confirmation_payloads_read": false,
+  "train_days": 3000,
+  "train_manifest_sha256": "2ade5980527aa068f0d8ff437dbe26ee6666939c8dcc3f612539ca0a32316e0d",
+  "distinct_day_signatures": 3000,
+  "task_count_distribution": {
+    "60": 1000,
+    "80": 1000,
+    "100": 1000
+  },
+  "vehicle_pool_size": 16,
+  "per_vehicle_static_attributes_identical_across_train_days": true,
+  "distinct_fleet_id_sets": 184,
+  "distinct_category_tonnage_profiles": 3,
+  "scenarios": {
+    "high_load": {
+      "days": 1000,
+      "vehicle_count_distribution": {
+        "11": 664,
+        "12": 336
+      },
+      "distinct_fleet_id_sets": 180,
+      "distinct_category_tonnage_profiles": 2
+    },
+    "regular": {
+      "days": 1000,
+      "vehicle_count_distribution": {
+        "15": 1000
+      },
+      "distinct_fleet_id_sets": 4,
+      "distinct_category_tonnage_profiles": 1
+    },
+    "urgent": {
+      "days": 1000,
+      "vehicle_count_distribution": {
+        "15": 1000
+      },
+      "distinct_fleet_id_sets": 4,
+      "distinct_category_tonnage_profiles": 1
+    }
+  },
+  "all_joint_templates": 856,
+  "v3_train_observed_source_templates": 672,
+  "iid_template_pool": 605,
+  "ood_template_pool": 67,
+  "v32_train_used_template_count": 605,
+  "raw_originals": [
+    {
+      "path": "raw_dispatch/车辆分派记录10月.xls",
+      "sha256": "e8b8baba543fd8bc117e09bac699f504084ce1cc68df518ba58991ad12dbbbe5",
+      "bytes": 8988160,
+      "sheets": [
+        {
+          "name": "分派",
+          "data_rows": 11310,
+          "columns": 51
+        }
+      ]
+    },
+    {
+      "path": "raw_dispatch/车辆分派记录11月.xls",
+      "sha256": "336a13acca271e0f8a27a7d348a80aaa461dfc5dee96627c3c228331623f2088",
+      "bytes": 9710080,
+      "sheets": [
+        {
+          "name": "分派",
+          "data_rows": 12241,
+          "columns": 51
+        }
+      ]
+    },
+    {
+      "path": "raw_dispatch/车辆分派记录12月.xls",
+      "sha256": "d85ed3ebc4228c2a577584821c83942d1b4b76922a532dd74ef4332b53276af8",
+      "bytes": 9559552,
+      "sheets": [
+        {
+          "name": "分派",
+          "data_rows": 12038,
+          "columns": 51
+        }
+      ]
+    }
+  ]
+}
