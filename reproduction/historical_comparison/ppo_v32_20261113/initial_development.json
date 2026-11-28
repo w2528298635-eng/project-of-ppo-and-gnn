@@ -1,0 +1,120 @@
+{
+  "metrics": {
+    "days": 18,
+    "mean_total_tardiness_min": 7172.894308753478,
+    "median_total_tardiness_min": 7006.83193474148,
+    "p90_total_tardiness_min": 14489.574048768358,
+    "within_720_rate": 0.6666666666666666
+  },
+  "rows": [
+    {
+      "instance_id": "v32-development-100-high_load-000000-00",
+      "max_completion_min": 878.1254301751575,
+      "tardiness_min": 14388.902491047662,
+      "within_720": false
+    },
+    {
+      "instance_id": "v32-development-100-regular-000000-00",
+      "max_completion_min": 656.7258534494914,
+      "tardiness_min": 8073.377320165504,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-100-urgent-000000-00",
+      "max_completion_min": 683.2638456262106,
+      "tardiness_min": 11311.971222302238,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-60-high_load-000000-00",
+      "max_completion_min": 675.0712160846522,
+      "tardiness_min": 3669.07320330755,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-60-regular-000000-00",
+      "max_completion_min": 382.92674858061105,
+      "tardiness_min": 1744.558478654069,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-60-urgent-000000-00",
+      "max_completion_min": 377.91525349344266,
+      "tardiness_min": 2361.737752629269,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-80-high_load-000000-00",
+      "max_completion_min": 1039.552189570227,
+      "tardiness_min": 10295.801454245615,
+      "within_720": false
+    },
+    {
+      "instance_id": "v32-development-80-regular-000000-00",
+      "max_completion_min": 549.2927192518894,
+      "tardiness_min": 4777.553850078677,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-80-urgent-000000-00",
+      "max_completion_min": 560.5440484561761,
+      "tardiness_min": 6737.23406765216,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-100-high_load-000001-00",
+      "max_completion_min": 1375.076313461078,
+      "tardiness_min": 15936.638721595116,
+      "within_720": false
+    },
+    {
+      "instance_id": "v32-development-100-regular-000001-00",
+      "max_completion_min": 592.1757444250362,
+      "tardiness_min": 7644.2728935037785,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-100-urgent-000001-00",
+      "max_completion_min": 1097.2548815291248,
+      "tardiness_min": 14724.47435011665,
+      "within_720": false
+    },
+    {
+      "instance_id": "v32-development-60-high_load-000001-00",
+      "max_completion_min": 753.8398864810327,
+      "tardiness_min": 4169.092980594136,
+      "within_720": false
+    },
+    {
+      "instance_id": "v32-development-60-regular-000001-00",
+      "max_completion_min": 356.58429452529447,
+      "tardiness_min": 1162.2089028809721,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-60-urgent-000001-00",
+      "max_completion_min": 384.2658818600303,
+      "tardiness_min": 2905.28513184535,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-80-high_load-000001-00",
+      "max_completion_min": 887.3150712399917,
+      "tardiness_min": 8567.748868223109,
+      "within_720": false
+    },
+    {
+      "instance_id": "v32-development-80-regular-000001-00",
+      "max_completion_min": 490.9445192218021,
+      "tardiness_min": 3365.7360668899305,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-80-urgent-000001-00",
+      "max_completion_min": 475.36269918921914,
+      "tardiness_min": 7276.429801830801,
+      "within_720": true
+    }
+  ],
+  "subset_days": 18
+}

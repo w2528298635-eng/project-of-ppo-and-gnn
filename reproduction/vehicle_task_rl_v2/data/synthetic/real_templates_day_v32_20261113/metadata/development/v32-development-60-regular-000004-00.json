@@ -1,0 +1,180 @@
+{
+  "cohort": "development",
+  "construction_witness_within_720": true,
+  "instance_id": "v32-development-60-regular-000004-00",
+  "reference_rule_metrics": {
+    "ect": {
+      "completed": true,
+      "instance_id": "v32-development-60-regular-000004-00",
+      "makespan_min": 315.0024444489092,
+      "on_time_rate": 0.8666666666666667,
+      "rule": "ect",
+      "total_tardiness_min": 639.8513537553749,
+      "within_720": true
+    },
+    "edd": {
+      "completed": true,
+      "instance_id": "v32-development-60-regular-000004-00",
+      "makespan_min": 333.12426860286007,
+      "on_time_rate": 1.0,
+      "rule": "edd",
+      "total_tardiness_min": 0.0,
+      "within_720": true
+    },
+    "min_slack": {
+      "completed": true,
+      "instance_id": "v32-development-60-regular-000004-00",
+      "makespan_min": 335.4384710565868,
+      "on_time_rate": 1.0,
+      "rule": "min_slack",
+      "total_tardiness_min": 0.0,
+      "within_720": true
+    }
+  },
+  "scenario": "regular",
+  "signature_sha256": "5a1cb07e6d00a6c060a99cc2c1e974aa0a99a25d6a203b3c9331a6ef80ee7590",
+  "source_instance_sha256": "cf62fcd590753939a6dd36c9fc2202fb65acdbedb012c79d71c911741d55b6b0",
+  "source_metadata_sha256": "2be64624912431b95844c921a7017b6a0f081156d885382777d2cb123a58db5e",
+  "source_v31_instance_id": "v3-development-60-regular-000004-00",
+  "split": "validation",
+  "task_count": 60,
+  "trace": {
+    "composed_successor_fraction": 0.0005649717514124294,
+    "due_tier_counts": {
+      "normal": 27,
+      "relaxed": 20,
+      "urgent": 13
+    },
+    "initial_route_modes": {
+      "observed": 960
+    },
+    "instance_id": "v32-development-60-regular-000004-00",
+    "loaded_route_modes": {
+      "observed": 60
+    },
+    "scenario": "regular",
+    "source_v31_instance_id": "v3-development-60-regular-000004-00",
+    "successor_route_modes": {
+      "composed": 2,
+      "observed": 3538
+    },
+    "task_count": 60,
+    "template_ids": [
+      "tpl-dcf9b39a23b47394369b",
+      "tpl-6577a926c359e68ac267",
+      "tpl-908b4278d5ce701f3301",
+      "tpl-a4d7ee14bc5830588406",
+      "tpl-c78ca2c67245934adf16",
+      "tpl-dcf9b39a23b47394369b",
+      "tpl-a4d7ee14bc5830588406",
+      "tpl-388e8558683322ae1218",
+      "tpl-71480783d0440d6c6e15",
+      "tpl-c91c9d18c6e4c47ebe4e",
+      "tpl-dcf9b39a23b47394369b",
+      "tpl-dcf9b39a23b47394369b",
+      "tpl-8d6bef7f0caaeb06943a",
+      "tpl-388e8558683322ae1218",
+      "tpl-990b83dad385979384d3",
+      "tpl-608bd9a10738cb0466ee",
+      "tpl-608bd9a10738cb0466ee",
+      "tpl-43900ff3822fbbdfb7a1",
+      "tpl-c419e6bb8920f423e5a3",
+      "tpl-8d6bef7f0caaeb06943a",
+      "tpl-8d6bef7f0caaeb06943a",
+      "tpl-e8632b8c068f83a0d732",
+      "tpl-519996a834c4b6fc9e3e",
+      "tpl-30814374a13f9c99bc53",
+      "tpl-ea64ceaa9e3725238075",
+      "tpl-dcf9b39a23b47394369b",
+      "tpl-519996a834c4b6fc9e3e",
+      "tpl-39325501c8ad11fedc88",
+      "tpl-a2e3da8ad61d30418b75",
+      "tpl-908b4278d5ce701f3301",
+      "tpl-12d53a19ce5522a66dd5",
+      "tpl-ab122d43113d6aa0e524",
+      "tpl-514ba1d54c9bcebb6837",
+      "tpl-c419e6bb8920f423e5a3",
+      "tpl-dcf9b39a23b47394369b",
+      "tpl-dcf9b39a23b47394369b",
+      "tpl-908b4278d5ce701f3301",
+      "tpl-608bd9a10738cb0466ee",
+      "tpl-d4ffe131667711299add",
+      "tpl-ea64ceaa9e3725238075",
+      "tpl-8d6bef7f0caaeb06943a",
+      "tpl-c419e6bb8920f423e5a3",
+      "tpl-c959c34e0787b7df7057",
+      "tpl-b26d2ffc99276fb5710f",
+      "tpl-a42b15e5e3d9802c47c9",
+      "tpl-608bd9a10738cb0466ee",
+      "tpl-c419e6bb8920f423e5a3",
+      "tpl-388e8558683322ae1218",
+      "tpl-c72ecc66e3a659616579",
+      "tpl-908b4278d5ce701f3301",
+      "tpl-f06981a066e521d79bef",
+      "tpl-c31aa29b2cdd8d4ee0c8",
+      "tpl-388e8558683322ae1218",
+      "tpl-7afe039b8730bfa04869",
+      "tpl-77bcceb891df20650e71",
+      "tpl-bb4b75ad85bd526956c9",
+      "tpl-33d2662866da317b3c8e",
+      "tpl-dcf9b39a23b47394369b",
+      "tpl-0574e97c3da5fd2cb4fb",
+      "tpl-608bd9a10738cb0466ee"
+    ],
+    "transform": {
+      "intensity": 1.0,
+      "processing_durations_preserved": true,
+      "promoted_by_category": {
+        "叉车": 5,
+        "牵引车": 1,
+        "货车": 2
+      },
+      "promoted_task_ids": [
+        "v32-development-60-regular-000004-00-order-0012",
+        "v32-development-60-regular-000004-00-order-0013",
+        "v32-development-60-regular-000004-00-order-0031",
+        "v32-development-60-regular-000004-00-order-0040",
+        "v32-development-60-regular-000004-00-order-0045",
+        "v32-development-60-regular-000004-00-order-0048",
+        "v32-development-60-regular-000004-00-order-0052",
+        "v32-development-60-regular-000004-00-order-0059"
+      ],
+      "promotion_fractions": {
+        "叉车": 0.15,
+        "牵引车": 0.08,
+        "货车": 0.15
+      },
+      "removed_vehicle_ids": [
+        "2601-272"
+      ],
+      "route_matrices_preserved": true,
+      "scenario": "regular",
+      "seed": 365936258373421925,
+      "transform_version": "capacity_deadline_v1",
+      "urgent_slack_range_min": [
+        25.0,
+        70.0
+      ]
+    },
+    "vehicle_ids": [
+      "2601-144",
+      "2601-176",
+      "2601-177",
+      "2601-180",
+      "2601-196",
+      "2601-281",
+      "2701-129",
+      "2701-130",
+      "2701-132",
+      "2701-143",
+      "2701-150",
+      "2702-022",
+      "2702-023",
+      "2702-026",
+      "2702-033"
+    ]
+  },
+  "version": "day-v32-capacity-deadline-20261113",
+  "witness_action_pairs_sha256": "dbe60473dd3e97d84ee1e9bfa16a319031ea6c988c7880a0ccef418a26108a91",
+  "witness_rule": "ect"
+}

@@ -1,0 +1,41 @@
+{
+  "status": "pass",
+  "frozen_source_files": 85,
+  "sealed_dataset_files_hashed": 7205,
+  "journal_lines": 2280,
+  "updates_per_seed_arm": 190,
+  "development_files": 12,
+  "development_days_per_file": 150,
+  "within_720_each_file": 150,
+  "mean_tardiness_by_seed_arm": {
+    "20261122-A": 2953.3773664667915,
+    "20261122-B": 2940.2639977938047,
+    "20261122-C": 3002.51573679879,
+    "20261122-D": 3022.203359544781,
+    "20261123-A": 3001.02220895419,
+    "20261123-B": 2958.3577104927517,
+    "20261123-C": 3188.6434656022316,
+    "20261123-D": 2860.237111799607,
+    "20261124-A": 2934.472315698117,
+    "20261124-B": 2978.804669524403,
+    "20261124-C": 2885.422274713819,
+    "20261124-D": 2819.188636675876
+  },
+  "mean_tardiness_three_seeds": {
+    "A": 2962.9572970397,
+    "B": 2959.1421259369868,
+    "C": 3025.52715903828,
+    "D": 2900.543036006755
+  },
+  "checkpoint_checks": {
+    "performed": true,
+    "all_12_model_digests_match": true,
+    "all_tensors_finite": true,
+    "cpu_only": true
+  },
+  "historical_mean_tardiness": 2957.492774573471,
+  "historical_selected_update": 120,
+  "reserved_instances_deserialized": false,
+  "training_started": false,
+  "inference_started": false
+}

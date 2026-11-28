@@ -1,0 +1,20 @@
+{
+  "reason": "The first three complete four-arm updates took 12.6, 10.5, and 9.1 minutes, including initial loading. At the observed post-initial pace, 570 fixed updates would exceed the original 88-hour training cutoff. The wall-clock limit is amended before further training; algorithm, data, seeds, fixed update count, and original started_epoch remain unchanged.",
+  "amended_utc": "2026-11-22T17:56:16Z",
+  "original_protocol_sha256": "d5cf4d84a7cdb5c2d8ce7ba1cb8af607b36fcd7209fc7323ad94d14c0a9ede22",
+  "original_wall_hours": 96.0,
+  "new_wall_hours": 144.0,
+  "started_epoch": 1795367983.0808308,
+  "last_verified_seed": 20261122,
+  "last_verified_update": 3,
+  "last_verified_journal_sha256": "8f874ff08202936aec003b6bae5b5bc4c5dd5636fb96f1bbf4bae4a27f5a4a11",
+  "amended_watchdog_sha256": "67684d2347c36a8633de6d0a18c0059b125d498594a291a5135829692461a501",
+  "amended_protocol_sha256": "e8b4632f4a391d9fd545552993d64dcf6581c5328aea8655d75c40f22068a9de",
+  "resumed_watchdog_pid": 24196,
+  "resumed_actual_python_pid": 19816,
+  "stopped_owned_pids": [20168, 17896, 14972, 24780],
+  "stopped_tree_verified": true,
+  "os_lock_reacquired_after_stop": true,
+  "test_read": false,
+  "confirmation_read": false
+}

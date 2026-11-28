@@ -1,0 +1,3 @@
+watchdog started pid=24196 utc=2026-11-22T17:58:14.0140632Z
+attempt=20261122T175814070Z actual_pid=1704 exit_code=0 stdout=D:\vehicle_task_rl_v2_runtime\runs\ppo_v32_counterfactual_durable_20261123_001_amended_20261122T175814070Z.stdout.log stderr=D:\vehicle_task_rl_v2_runtime\runs\ppo_v32_counterfactual_durable_20261123_001_amended_20261122T175814070Z.stderr.log
+watchdog stopped: campaign status=complete

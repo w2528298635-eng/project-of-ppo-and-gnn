@@ -1,0 +1,9 @@
+{
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "torch": "2.14.1+cu126",
+  "torch_cuda_runtime": "12.6",
+  "numpy": "1.26.4",
+  "gpu": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+  "original_python_executable": "D:\\vehicle_task_rl_v2_runtime\\venv\\Scripts\\python.exe"
+}

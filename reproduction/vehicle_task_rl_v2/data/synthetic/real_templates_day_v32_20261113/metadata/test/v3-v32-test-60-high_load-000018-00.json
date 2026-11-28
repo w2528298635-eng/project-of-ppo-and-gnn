@@ -1,0 +1,141 @@
+{
+  "cohort": "test",
+  "construction_witness_within_720": true,
+  "instance_id": "v3-v32-test-60-high_load-000018-00",
+  "rule_scores_persisted": false,
+  "scenario": "high_load",
+  "signature_sha256": "f06b042194911645739e72bce6fc383cc442ad60f30a69e53de54ceb0a365388",
+  "split": "test",
+  "task_count": 60,
+  "trace": {
+    "composed_successor_fraction": 0.0,
+    "due_tier_counts": {
+      "normal": 47,
+      "relaxed": 3,
+      "urgent": 10
+    },
+    "initial_route_modes": {
+      "observed": 720
+    },
+    "instance_id": "v3-v32-test-60-high_load-000018-00",
+    "loaded_route_modes": {
+      "observed": 60
+    },
+    "scenario": "high_load",
+    "successor_route_modes": {
+      "observed": 3540
+    },
+    "task_count": 60,
+    "template_ids": [
+      "tpl-dcf9b39a23b47394369b",
+      "tpl-ddd378a93e2d3681ede1",
+      "tpl-dcf9b39a23b47394369b",
+      "tpl-ddd378a93e2d3681ede1",
+      "tpl-b9e7d3c0d0f10035eb9c",
+      "tpl-608bd9a10738cb0466ee",
+      "tpl-608bd9a10738cb0466ee",
+      "tpl-279511d07ae601986159",
+      "tpl-608bd9a10738cb0466ee",
+      "tpl-b9458293f22a3def6be7",
+      "tpl-e7881db664eb643c6052",
+      "tpl-166b4d53c04688cf896f",
+      "tpl-dcf9b39a23b47394369b",
+      "tpl-2ac11f723461fefa4a9e",
+      "tpl-2ac11f723461fefa4a9e",
+      "tpl-608bd9a10738cb0466ee",
+      "tpl-efcc0791f32c698c6483",
+      "tpl-81a999ff5b5774132843",
+      "tpl-a4d7ee14bc5830588406",
+      "tpl-b182d2981c506b253f00",
+      "tpl-ddd378a93e2d3681ede1",
+      "tpl-8fa73cf1c7c35d0e13fc",
+      "tpl-b9458293f22a3def6be7",
+      "tpl-81a999ff5b5774132843",
+      "tpl-b9458293f22a3def6be7",
+      "tpl-dd5d6800e8535928b502",
+      "tpl-48cbbebd79e470687356",
+      "tpl-ed7c21dd7e5f2e79df2a",
+      "tpl-ddd378a93e2d3681ede1",
+      "tpl-55e22b27b74a27c94149",
+      "tpl-1a0197578aa343527db9",
+      "tpl-18a0e8760ee09eb09ae1",
+      "tpl-608bd9a10738cb0466ee",
+      "tpl-1d2a5765216fa9bc2e42",
+      "tpl-519996a834c4b6fc9e3e",
+      "tpl-d0aa2fe2054b303ea688",
+      "tpl-20275f32aadf1f674019",
+      "tpl-b9e7d3c0d0f10035eb9c",
+      "tpl-dcf9b39a23b47394369b",
+      "tpl-b9458293f22a3def6be7",
+      "tpl-ba2b7da247d6b6c41116",
+      "tpl-dd5d6800e8535928b502",
+      "tpl-48cbbebd79e470687356",
+      "tpl-5a6571162699fe871e80",
+      "tpl-ee5c44592a39fc72392a",
+      "tpl-dcf9b39a23b47394369b",
+      "tpl-e336ebb782c404caa878",
+      "tpl-ddd378a93e2d3681ede1",
+      "tpl-81a999ff5b5774132843",
+      "tpl-519996a834c4b6fc9e3e",
+      "tpl-81a999ff5b5774132843",
+      "tpl-519996a834c4b6fc9e3e",
+      "tpl-0623492cd02301adb5df",
+      "tpl-608bd9a10738cb0466ee",
+      "tpl-4b5300ab775ca52a6d29",
+      "tpl-2ac11f723461fefa4a9e",
+      "tpl-2ac11f723461fefa4a9e",
+      "tpl-b4ffc1cee560745d299a",
+      "tpl-b9458293f22a3def6be7",
+      "tpl-2ac11f723461fefa4a9e"
+    ],
+    "transform": {
+      "intensity": 1.0,
+      "processing_durations_preserved": true,
+      "promoted_by_category": {
+        "叉车": 5,
+        "牵引车": 1,
+        "货车": 2
+      },
+      "promoted_task_ids": [
+        "v3-v32-test-60-high_load-000018-00-order-0005",
+        "v3-v32-test-60-high_load-000018-00-order-0006",
+        "v3-v32-test-60-high_load-000018-00-order-0016",
+        "v3-v32-test-60-high_load-000018-00-order-0042",
+        "v3-v32-test-60-high_load-000018-00-order-0044",
+        "v3-v32-test-60-high_load-000018-00-order-0051",
+        "v3-v32-test-60-high_load-000018-00-order-0052",
+        "v3-v32-test-60-high_load-000018-00-order-0056"
+      ],
+      "promotion_fractions": {
+        "叉车": 0.15,
+        "牵引车": 0.08,
+        "货车": 0.15
+      },
+      "removed_vehicle_ids": [
+        "2601-272"
+      ],
+      "route_matrices_preserved": true,
+      "scenario": "high_load",
+      "seed": 7929134624444433879,
+      "transform_version": "capacity_deadline_v1",
+      "urgent_slack_range_min": [
+        25.0,
+        70.0
+      ]
+    },
+    "vehicle_ids": [
+      "2601-176",
+      "2601-177",
+      "2601-196",
+      "2601-281",
+      "2701-129",
+      "2701-132",
+      "2701-143",
+      "2701-150",
+      "2702-022",
+      "2702-026",
+      "2702-033"
+    ]
+  },
+  "version": "day-v32-capacity-deadline-20261113"
+}

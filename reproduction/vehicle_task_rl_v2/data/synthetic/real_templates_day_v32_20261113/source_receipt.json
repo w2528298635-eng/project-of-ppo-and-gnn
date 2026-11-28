@@ -1,0 +1,10 @@
+{
+  "source_cohorts_read": [
+    "train",
+    "development",
+    "confirmation"
+  ],
+  "v31_manifest_sha256": "e27c1107a14339c82bddf85a77ee5c0df768f8401ce38e5202f7f5730d3a53a0",
+  "v31_test_contents_read": false,
+  "v31_test_used": false
+}

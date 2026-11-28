@@ -1,0 +1,39 @@
+extends: base.yaml
+
+experiment:
+  seed: 20261003
+  action_time_features: true
+  balance_lambda: 0.05
+
+ppo:
+  learning_rate: 0.0001
+  gae_lambda: 0.99
+  optimization_epochs: 4
+  minibatch_size: 8
+  target_kl: 0.02
+
+runtime:
+  checkpoint_every_updates: 5
+  max_stage_wall_hours: 12
+  early_stop_patience_evaluations: 24
+
+evaluation:
+  every_updates: 10
+
+improvement:
+  pretrain_epochs: 12
+  pretrain_learning_rate: 0.0003
+  pretrain_examples_per_day: 32
+  pretrain_evaluate_every: 3
+  total_updates: 600
+  episodes_per_update: 8
+  reward_scale_min: 1000.0
+  refresh_every_updates: 25
+  refresh_days: 3
+  refresh_samples: 8
+  refresh_imitation_epochs: 1
+  refresh_examples_per_day: 16
+  final_learning_rate: 0.00003
+  final_entropy_coefficient: 0.001
+  final_samples: 8
+  cpu_threads: 2

@@ -1,0 +1,16 @@
+extends: base.yaml
+
+curriculum:
+  - {name: overfit10, sizes: [10], max_updates: 100, episodes_per_update: 4}
+  - {name: stable50, sizes: [50], max_updates: 300, episodes_per_update: 4}
+  - {name: mixed, sizes: [50, 100, 200], max_updates: 800, episodes_per_update: 4}
+  - {name: full_days, sizes: [full], max_updates: 350, episodes_per_update: 1}
+
+runtime:
+  checkpoint_every_updates: 25
+  max_stage_wall_hours: 12
+  early_stop_patience_evaluations: 12
+
+evaluation:
+  every_updates: 25
+  max_tasks_per_instance: 50

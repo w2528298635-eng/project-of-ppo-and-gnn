@@ -1,0 +1,7 @@
+extends: base.yaml
+curriculum:
+  - {name: smoke10, sizes: [10], max_updates: 50, episodes_per_update: 2}
+evaluation:
+  every_updates: 10
+  seeds: [20260920, 20260921, 20260922]
+  max_tasks_per_instance: 20

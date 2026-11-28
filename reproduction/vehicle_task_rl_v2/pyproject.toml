@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=75", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vehicle-task-rl"
+version = "0.1.0"
+description = "Append-only vehicle-task scheduling with a relational GNN and PPO"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "numpy==1.26.4",
+  "pandas==2.2.3",
+  "openpyxl==3.1.5",
+  "networkx==3.4.2",
+  "matplotlib==3.9.2",
+  "PyYAML==6.0.2",
+]
+
+[project.optional-dependencies]
+test = ["pytest==8.3.5"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+addopts = "--strict-markers"
+testpaths = ["tests"]
+markers = [
+  "integration: requires the local read-only Waigaoqiao source files",
+  "cuda: requires a CUDA-capable PyTorch runtime",
+]

@@ -1,0 +1,5023 @@
+{
+  "all_development_metrics": {
+    "days": 150,
+    "mean_total_tardiness_min": 2957.492774573471,
+    "median_total_tardiness_min": 2092.6185520590634,
+    "p90_total_tardiness_min": 7201.360030257044,
+    "within_720_rate": 1.0
+  },
+  "cohort": "development",
+  "confirmation_read": false,
+  "evaluated_days": 150,
+  "full_development_evaluation": true,
+  "paired_comparisons_to_reference_rules": {
+    "ect": {
+      "baseline_feasible_days": 150,
+      "baseline_total_tardiness_min": 645237.1240381123,
+      "common_feasible_days": 150,
+      "improvement_fraction": 0.31246374447633773,
+      "instance_count": 150,
+      "model_feasible_days": 150,
+      "model_total_tardiness_min": 443623.9161860206
+    },
+    "edd": {
+      "baseline_feasible_days": 150,
+      "baseline_total_tardiness_min": 456745.51009444526,
+      "common_feasible_days": 150,
+      "improvement_fraction": 0.028728457354099436,
+      "instance_count": 150,
+      "model_feasible_days": 150,
+      "model_total_tardiness_min": 443623.9161860206
+    },
+    "min_slack": {
+      "baseline_feasible_days": 150,
+      "baseline_total_tardiness_min": 506868.9436617996,
+      "common_feasible_days": 150,
+      "improvement_fraction": 0.12477589772787157,
+      "instance_count": 150,
+      "model_feasible_days": 150,
+      "model_total_tardiness_min": 443623.9161860206
+    }
+  },
+  "policy_rows": [
+    {
+      "instance_id": "v32-development-100-high_load-000000-00",
+      "max_completion_min": 619.9628299472271,
+      "tardiness_min": 9180.63108454936,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-100-high_load-000001-00",
+      "max_completion_min": 653.7669643449951,
+      "tardiness_min": 6540.563798733846,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-100-high_load-000002-00",
+      "max_completion_min": 628.0560653614918,
+      "tardiness_min": 5470.945767513067,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-100-high_load-000003-00",
+      "max_completion_min": 635.5108768191311,
+      "tardiness_min": 7451.186336656098,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-100-high_load-000004-00",
+      "max_completion_min": 675.8600293906474,
+      "tardiness_min": 5871.775726236499,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-100-high_load-000005-00",
+      "max_completion_min": 615.6816361489467,
+      "tardiness_min": 5246.646972238739,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-100-high_load-000006-00",
+      "max_completion_min": 625.3332037508945,
+      "tardiness_min": 6014.910055231417,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-100-high_load-000007-00",
+      "max_completion_min": 655.7322549538833,
+      "tardiness_min": 7187.151629108686,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-100-high_load-000008-00",
+      "max_completion_min": 656.9818163124233,
+      "tardiness_min": 7065.11678225369,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-100-high_load-000009-00",
+      "max_completion_min": 634.4096904695742,
+      "tardiness_min": 3055.6136414868442,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-100-high_load-000010-00",
+      "max_completion_min": 638.8584798978668,
+      "tardiness_min": 6335.371119587469,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-100-high_load-000011-00",
+      "max_completion_min": 641.594060072466,
+      "tardiness_min": 6053.6108677002,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-100-high_load-000012-00",
+      "max_completion_min": 638.3648717922513,
+      "tardiness_min": 4977.258321070137,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-100-high_load-000013-00",
+      "max_completion_min": 628.3757553332503,
+      "tardiness_min": 8257.97363271491,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-100-high_load-000014-00",
+      "max_completion_min": 591.9315877877686,
+      "tardiness_min": 5761.514570368509,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-100-high_load-000015-00",
+      "max_completion_min": 647.5295130273387,
+      "tardiness_min": 1956.189679007251,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-100-high_load-000016-00",
+      "max_completion_min": 655.8698405016881,
+      "tardiness_min": 2110.9552228149196,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-100-regular-000000-00",
+      "max_completion_min": 549.3366582186359,
+      "tardiness_min": 257.90218229971106,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-100-regular-000001-00",
+      "max_completion_min": 534.1722580401788,
+      "tardiness_min": 2316.832970730936,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-100-regular-000002-00",
+      "max_completion_min": 544.6279715391136,
+      "tardiness_min": 4098.275085629889,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-100-regular-000003-00",
+      "max_completion_min": 550.6551097137851,
+      "tardiness_min": 2893.324321396917,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-100-regular-000004-00",
+      "max_completion_min": 557.1705223635116,
+      "tardiness_min": 7329.235640592266,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-100-regular-000005-00",
+      "max_completion_min": 549.6975086044562,
+      "tardiness_min": 720.3124969506339,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-100-regular-000006-00",
+      "max_completion_min": 529.0652994617462,
+      "tardiness_min": 2860.3631088110933,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-100-regular-000007-00",
+      "max_completion_min": 619.8511706418138,
+      "tardiness_min": 3244.0898768815923,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-100-regular-000008-00",
+      "max_completion_min": 530.2934980650307,
+      "tardiness_min": 3561.2428996443227,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-100-regular-000009-00",
+      "max_completion_min": 520.7285446927876,
+      "tardiness_min": 1284.6726901787079,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-100-regular-000010-00",
+      "max_completion_min": 560.5670724888471,
+      "tardiness_min": 2567.637839447904,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-100-regular-000011-00",
+      "max_completion_min": 552.8881250260964,
+      "tardiness_min": 8156.943796687952,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-100-regular-000012-00",
+      "max_completion_min": 541.5045656079303,
+      "tardiness_min": 161.34826025172111,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-100-regular-000013-00",
+      "max_completion_min": 486.3533798834686,
+      "tardiness_min": 1764.3502538248538,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-100-regular-000014-00",
+      "max_completion_min": 581.2310057845845,
+      "tardiness_min": 744.7406042268074,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-100-regular-000015-00",
+      "max_completion_min": 545.5997102870294,
+      "tardiness_min": 4033.5743840031155,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-100-regular-000016-00",
+      "max_completion_min": 594.4503849661095,
+      "tardiness_min": 2683.689639212135,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-100-urgent-000000-00",
+      "max_completion_min": 524.06812179163,
+      "tardiness_min": 7079.880487150079,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-100-urgent-000001-00",
+      "max_completion_min": 527.338671308902,
+      "tardiness_min": 6362.87421513311,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-100-urgent-000002-00",
+      "max_completion_min": 551.7248542574819,
+      "tardiness_min": 5310.567940662556,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-100-urgent-000003-00",
+      "max_completion_min": 530.9371424669774,
+      "tardiness_min": 7494.56285633032,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-100-urgent-000004-00",
+      "max_completion_min": 551.7951565301664,
+      "tardiness_min": 8593.938967904807,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-100-urgent-000005-00",
+      "max_completion_min": 560.5089946682367,
+      "tardiness_min": 7458.619066280563,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-100-urgent-000006-00",
+      "max_completion_min": 538.3309985535735,
+      "tardiness_min": 4521.373032578096,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-100-urgent-000007-00",
+      "max_completion_min": 551.8602875139402,
+      "tardiness_min": 8017.8848253380465,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-100-urgent-000008-00",
+      "max_completion_min": 558.7168600064946,
+      "tardiness_min": 8036.132940781296,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-100-urgent-000009-00",
+      "max_completion_min": 545.3489303099111,
+      "tardiness_min": 8110.742639761173,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-100-urgent-000010-00",
+      "max_completion_min": 525.2865713842209,
+      "tardiness_min": 8818.023073014889,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-100-urgent-000011-00",
+      "max_completion_min": 519.6114981330911,
+      "tardiness_min": 7403.573199627319,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-100-urgent-000012-00",
+      "max_completion_min": 537.3250867436002,
+      "tardiness_min": 8632.121825807484,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-100-urgent-000013-00",
+      "max_completion_min": 527.2939479054276,
+      "tardiness_min": 6717.833036778808,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-100-urgent-000014-00",
+      "max_completion_min": 535.0687100456339,
+      "tardiness_min": 6400.437237951513,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-100-urgent-000015-00",
+      "max_completion_min": 541.3832029775547,
+      "tardiness_min": 6525.839459178755,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-60-high_load-000000-00",
+      "max_completion_min": 497.0609950768598,
+      "tardiness_min": 1105.2958078796805,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-60-high_load-000001-00",
+      "max_completion_min": 509.5514051675449,
+      "tardiness_min": 1572.270033284421,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-60-high_load-000002-00",
+      "max_completion_min": 504.96203981752615,
+      "tardiness_min": 1677.8545112101833,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-60-high_load-000003-00",
+      "max_completion_min": 452.71691811987347,
+      "tardiness_min": 482.55742083244223,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-60-high_load-000004-00",
+      "max_completion_min": 471.0991694978642,
+      "tardiness_min": 238.94770028540592,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-60-high_load-000005-00",
+      "max_completion_min": 514.1673973617535,
+      "tardiness_min": 2125.094538446935,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-60-high_load-000006-00",
+      "max_completion_min": 511.40677543787444,
+      "tardiness_min": 1964.7715288611648,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-60-high_load-000007-00",
+      "max_completion_min": 496.8899332284555,
+      "tardiness_min": 1020.5612253523233,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-60-high_load-000008-00",
+      "max_completion_min": 477.35326398268006,
+      "tardiness_min": 3192.9146868375706,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-60-high_load-000009-00",
+      "max_completion_min": 479.53238595313076,
+      "tardiness_min": 953.9326772355344,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-60-high_load-000010-00",
+      "max_completion_min": 516.92228662791,
+      "tardiness_min": 395.72172742892724,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-60-high_load-000011-00",
+      "max_completion_min": 499.6349543068183,
+      "tardiness_min": 8.263182249188503,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-60-high_load-000012-00",
+      "max_completion_min": 481.23858513237604,
+      "tardiness_min": 199.8408315956917,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-60-high_load-000013-00",
+      "max_completion_min": 457.3419607170847,
+      "tardiness_min": 2320.3710556917877,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-60-high_load-000014-00",
+      "max_completion_min": 510.5535918013537,
+      "tardiness_min": 738.6198498096077,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-60-high_load-000015-00",
+      "max_completion_min": 451.0709759453911,
+      "tardiness_min": 2161.086290854016,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-60-regular-000000-00",
+      "max_completion_min": 356.4071079895627,
+      "tardiness_min": 67.63837821117278,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-60-regular-000001-00",
+      "max_completion_min": 289.3898133428479,
+      "tardiness_min": 32.5274059753952,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-60-regular-000002-00",
+      "max_completion_min": 332.5797556533064,
+      "tardiness_min": 1134.3995310631021,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-60-regular-000003-00",
+      "max_completion_min": 329.21156481284623,
+      "tardiness_min": 6.157777428015208,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-60-regular-000004-00",
+      "max_completion_min": 320.3832556062981,
+      "tardiness_min": 0.0,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-60-regular-000005-00",
+      "max_completion_min": 333.72921463984704,
+      "tardiness_min": 172.85131376518092,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-60-regular-000006-00",
+      "max_completion_min": 361.29447217285025,
+      "tardiness_min": 150.81581359416,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-60-regular-000007-00",
+      "max_completion_min": 339.5884091271512,
+      "tardiness_min": 18.440755154371345,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-60-regular-000008-00",
+      "max_completion_min": 313.84152249824797,
+      "tardiness_min": 71.58968643464533,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-60-regular-000009-00",
+      "max_completion_min": 344.47149297216407,
+      "tardiness_min": 0.0,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-60-regular-000010-00",
+      "max_completion_min": 332.8746374206592,
+      "tardiness_min": 16.86206007378604,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-60-regular-000011-00",
+      "max_completion_min": 302.407237781194,
+      "tardiness_min": 0.0,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-60-regular-000012-00",
+      "max_completion_min": 300.56611907382523,
+      "tardiness_min": 17.5662153189362,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-60-regular-000013-00",
+      "max_completion_min": 362.5283188580195,
+      "tardiness_min": 22.23712878225564,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-60-regular-000014-00",
+      "max_completion_min": 308.9611349079348,
+      "tardiness_min": 24.469951679776983,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-60-regular-000015-00",
+      "max_completion_min": 337.5867598516274,
+      "tardiness_min": 0.0,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-60-regular-000016-00",
+      "max_completion_min": 324.76635780053834,
+      "tardiness_min": 0.0,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-60-urgent-000000-00",
+      "max_completion_min": 311.8326394926112,
+      "tardiness_min": 1251.0268751975773,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-60-urgent-000001-00",
+      "max_completion_min": 344.0928190331633,
+      "tardiness_min": 1980.6624883235208,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-60-urgent-000002-00",
+      "max_completion_min": 316.91781218365713,
+      "tardiness_min": 796.5767678709346,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-60-urgent-000003-00",
+      "max_completion_min": 320.2702286303705,
+      "tardiness_min": 1742.1020338442568,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-60-urgent-000004-00",
+      "max_completion_min": 327.91801709691373,
+      "tardiness_min": 1117.4138562588375,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-60-urgent-000005-00",
+      "max_completion_min": 338.7894631019914,
+      "tardiness_min": 2048.1067641262857,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-60-urgent-000006-00",
+      "max_completion_min": 339.95803283642,
+      "tardiness_min": 220.28874469131097,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-60-urgent-000007-00",
+      "max_completion_min": 318.4177247530053,
+      "tardiness_min": 1024.4330077059822,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-60-urgent-000008-00",
+      "max_completion_min": 316.57188075207756,
+      "tardiness_min": 1968.9227562490005,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-60-urgent-000009-00",
+      "max_completion_min": 361.3634246867672,
+      "tardiness_min": 102.50326578018385,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-60-urgent-000010-00",
+      "max_completion_min": 337.4712442555278,
+      "tardiness_min": 281.4547626883076,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-60-urgent-000011-00",
+      "max_completion_min": 305.5231143819339,
+      "tardiness_min": 428.8565552745535,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-60-urgent-000012-00",
+      "max_completion_min": 332.08159716654194,
+      "tardiness_min": 1869.2201470888856,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-60-urgent-000013-00",
+      "max_completion_min": 358.059312195264,
+      "tardiness_min": 1799.9002521575933,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-60-urgent-000014-00",
+      "max_completion_min": 318.7986607662885,
+      "tardiness_min": 1213.423186026195,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-60-urgent-000015-00",
+      "max_completion_min": 323.6922602035776,
+      "tardiness_min": 592.6965846743431,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-60-urgent-000016-00",
+      "max_completion_min": 323.0075184702615,
+      "tardiness_min": 2386.089565677384,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-80-high_load-000000-00",
+      "max_completion_min": 648.5543583055216,
+      "tardiness_min": 4234.8165002658125,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-80-high_load-000001-00",
+      "max_completion_min": 629.5725316075161,
+      "tardiness_min": 4632.117157157721,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-80-high_load-000002-00",
+      "max_completion_min": 605.2010008515335,
+      "tardiness_min": 4634.841259840121,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-80-high_load-000003-00",
+      "max_completion_min": 660.617829711945,
+      "tardiness_min": 3886.172429041966,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-80-high_load-000004-00",
+      "max_completion_min": 615.7672735817761,
+      "tardiness_min": 4452.436104237589,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-80-high_load-000005-00",
+      "max_completion_min": 621.6470598212385,
+      "tardiness_min": 5124.947703050916,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-80-high_load-000006-00",
+      "max_completion_min": 638.213059440986,
+      "tardiness_min": 2081.5961622357026,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-80-high_load-000007-00",
+      "max_completion_min": 633.619906762955,
+      "tardiness_min": 4782.728711397956,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-80-high_load-000008-00",
+      "max_completion_min": 611.7590753171373,
+      "tardiness_min": 4548.887131922765,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-80-high_load-000009-00",
+      "max_completion_min": 648.8486566473172,
+      "tardiness_min": 4476.702379639117,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-80-high_load-000010-00",
+      "max_completion_min": 653.2628113673317,
+      "tardiness_min": 6196.852812394498,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-80-high_load-000011-00",
+      "max_completion_min": 619.9544915856438,
+      "tardiness_min": 1896.947272666859,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-80-high_load-000012-00",
+      "max_completion_min": 642.6074470114343,
+      "tardiness_min": 3848.108826570253,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-80-high_load-000013-00",
+      "max_completion_min": 686.9272756722105,
+      "tardiness_min": 7543.471728390032,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-80-high_load-000014-00",
+      "max_completion_min": 666.3354777684071,
+      "tardiness_min": 6180.781905728679,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-80-high_load-000015-00",
+      "max_completion_min": 650.4603281321827,
+      "tardiness_min": 1110.7195657438438,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-80-high_load-000016-00",
+      "max_completion_min": 637.8986575190781,
+      "tardiness_min": 2103.6409418824237,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-80-regular-000000-00",
+      "max_completion_min": 458.53797917504306,
+      "tardiness_min": 285.90319103586734,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-80-regular-000001-00",
+      "max_completion_min": 426.91669366006676,
+      "tardiness_min": 357.26338903436954,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-80-regular-000002-00",
+      "max_completion_min": 455.62508119676755,
+      "tardiness_min": 353.47953911533773,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-80-regular-000003-00",
+      "max_completion_min": 459.6629644224838,
+      "tardiness_min": 1739.7456375726906,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-80-regular-000004-00",
+      "max_completion_min": 443.53348243926354,
+      "tardiness_min": 1197.761521574454,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-80-regular-000005-00",
+      "max_completion_min": 458.6002322478831,
+      "tardiness_min": 4.856902292601205,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-80-regular-000006-00",
+      "max_completion_min": 439.51835107573294,
+      "tardiness_min": 425.3099252840293,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-80-regular-000007-00",
+      "max_completion_min": 433.92960337777157,
+      "tardiness_min": 2025.5737798985442,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-80-regular-000008-00",
+      "max_completion_min": 429.27453380089867,
+      "tardiness_min": 670.2476437134378,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-80-regular-000009-00",
+      "max_completion_min": 413.24412288621744,
+      "tardiness_min": 454.70447217048377,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-80-regular-000010-00",
+      "max_completion_min": 440.5941969820568,
+      "tardiness_min": 1476.7725674901358,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-80-regular-000011-00",
+      "max_completion_min": 439.15778974698964,
+      "tardiness_min": 688.6163544404628,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-80-regular-000012-00",
+      "max_completion_min": 443.7611519092402,
+      "tardiness_min": 2225.165526870049,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-80-regular-000013-00",
+      "max_completion_min": 464.10765767850194,
+      "tardiness_min": 1497.692543139654,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-80-regular-000014-00",
+      "max_completion_min": 417.34043154231654,
+      "tardiness_min": 223.96202395655894,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-80-regular-000015-00",
+      "max_completion_min": 416.92750186998853,
+      "tardiness_min": 1675.2904317843704,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-80-urgent-000000-00",
+      "max_completion_min": 422.04432775087093,
+      "tardiness_min": 3745.6153082147493,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-80-urgent-000001-00",
+      "max_completion_min": 432.1378049224903,
+      "tardiness_min": 3890.2481929602227,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-80-urgent-000002-00",
+      "max_completion_min": 409.58322302801207,
+      "tardiness_min": 4957.833009397874,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-80-urgent-000003-00",
+      "max_completion_min": 436.0355320485923,
+      "tardiness_min": 3465.6967134800484,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-80-urgent-000004-00",
+      "max_completion_min": 456.3692325794109,
+      "tardiness_min": 792.7929143919457,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-80-urgent-000005-00",
+      "max_completion_min": 432.4632942424429,
+      "tardiness_min": 3402.7857580520003,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-80-urgent-000006-00",
+      "max_completion_min": 434.8667371447334,
+      "tardiness_min": 1989.0305204319052,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-80-urgent-000007-00",
+      "max_completion_min": 432.91681876608254,
+      "tardiness_min": 1465.405073765189,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-80-urgent-000008-00",
+      "max_completion_min": 432.135091829395,
+      "tardiness_min": 3628.897369086995,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-80-urgent-000009-00",
+      "max_completion_min": 409.4815681559935,
+      "tardiness_min": 3964.37860495741,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-80-urgent-000010-00",
+      "max_completion_min": 441.19827695786813,
+      "tardiness_min": 3655.832090633925,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-80-urgent-000011-00",
+      "max_completion_min": 421.47731248924475,
+      "tardiness_min": 1340.6796919108278,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-80-urgent-000012-00",
+      "max_completion_min": 431.29545045822283,
+      "tardiness_min": 4778.09159550279,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-80-urgent-000013-00",
+      "max_completion_min": 449.30693056373497,
+      "tardiness_min": 3457.455790075699,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-80-urgent-000014-00",
+      "max_completion_min": 427.8988393204385,
+      "tardiness_min": 3112.779401011374,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-80-urgent-000015-00",
+      "max_completion_min": 449.1371289978369,
+      "tardiness_min": 3280.2878781895583,
+      "within_720": true
+    },
+    {
+      "instance_id": "v32-development-80-urgent-000016-00",
+      "max_completion_min": 441.10627425310935,
+      "tardiness_min": 240.299471126911,
+      "within_720": true
+    }
+  ],
+  "reference_rules": {
+    "ect": {
+      "days": 150,
+      "mean_total_tardiness_min": 4301.58082692075,
+      "median_total_tardiness_min": 4014.811329189126,
+      "rows": [
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-high_load-000000-00",
+          "makespan_min": 623.9857940770232,
+          "on_time_rate": 0.44,
+          "rule": "ect",
+          "total_tardiness_min": 10270.10078367471,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-high_load-000001-00",
+          "makespan_min": 651.1933500746123,
+          "on_time_rate": 0.5,
+          "rule": "ect",
+          "total_tardiness_min": 8258.428161064958,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-high_load-000002-00",
+          "makespan_min": 639.4585827488897,
+          "on_time_rate": 0.6,
+          "rule": "ect",
+          "total_tardiness_min": 7694.853606025123,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-high_load-000003-00",
+          "makespan_min": 629.0177838506463,
+          "on_time_rate": 0.48,
+          "rule": "ect",
+          "total_tardiness_min": 9101.78167627084,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-high_load-000004-00",
+          "makespan_min": 660.5810084794197,
+          "on_time_rate": 0.52,
+          "rule": "ect",
+          "total_tardiness_min": 7256.437170922454,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-high_load-000005-00",
+          "makespan_min": 607.9452311302009,
+          "on_time_rate": 0.54,
+          "rule": "ect",
+          "total_tardiness_min": 6848.99654215022,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-high_load-000006-00",
+          "makespan_min": 627.3741163736211,
+          "on_time_rate": 0.48,
+          "rule": "ect",
+          "total_tardiness_min": 8937.109990741481,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-high_load-000007-00",
+          "makespan_min": 659.1751669728976,
+          "on_time_rate": 0.53,
+          "rule": "ect",
+          "total_tardiness_min": 8297.766506228534,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-high_load-000008-00",
+          "makespan_min": 674.2349287315993,
+          "on_time_rate": 0.53,
+          "rule": "ect",
+          "total_tardiness_min": 8284.593260610643,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-high_load-000009-00",
+          "makespan_min": 631.4357026757638,
+          "on_time_rate": 0.61,
+          "rule": "ect",
+          "total_tardiness_min": 5367.223186588493,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-high_load-000010-00",
+          "makespan_min": 633.8012356277083,
+          "on_time_rate": 0.47,
+          "rule": "ect",
+          "total_tardiness_min": 8166.80130153422,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-high_load-000011-00",
+          "makespan_min": 619.7012497031836,
+          "on_time_rate": 0.44,
+          "rule": "ect",
+          "total_tardiness_min": 7421.0274326659055,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-high_load-000012-00",
+          "makespan_min": 630.8560368057625,
+          "on_time_rate": 0.55,
+          "rule": "ect",
+          "total_tardiness_min": 7175.097919407577,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-high_load-000013-00",
+          "makespan_min": 600.7362725037125,
+          "on_time_rate": 0.47,
+          "rule": "ect",
+          "total_tardiness_min": 8747.065113426896,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-high_load-000014-00",
+          "makespan_min": 591.0884038753219,
+          "on_time_rate": 0.53,
+          "rule": "ect",
+          "total_tardiness_min": 7399.045321963033,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-high_load-000015-00",
+          "makespan_min": 624.4526840051972,
+          "on_time_rate": 0.62,
+          "rule": "ect",
+          "total_tardiness_min": 5079.765216263743,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-high_load-000016-00",
+          "makespan_min": 633.0231066045205,
+          "on_time_rate": 0.67,
+          "rule": "ect",
+          "total_tardiness_min": 4573.573894761623,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-regular-000000-00",
+          "makespan_min": 540.0967250994883,
+          "on_time_rate": 0.67,
+          "rule": "ect",
+          "total_tardiness_min": 4747.113138509094,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-regular-000001-00",
+          "makespan_min": 538.4640715568814,
+          "on_time_rate": 0.61,
+          "rule": "ect",
+          "total_tardiness_min": 4571.705002420667,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-regular-000002-00",
+          "makespan_min": 524.4897049687291,
+          "on_time_rate": 0.57,
+          "rule": "ect",
+          "total_tardiness_min": 6818.932757851033,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-regular-000003-00",
+          "makespan_min": 545.5420828457079,
+          "on_time_rate": 0.65,
+          "rule": "ect",
+          "total_tardiness_min": 5658.999656970822,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-regular-000004-00",
+          "makespan_min": 532.833574603991,
+          "on_time_rate": 0.49,
+          "rule": "ect",
+          "total_tardiness_min": 7187.443105189448,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-regular-000005-00",
+          "makespan_min": 537.9049590992739,
+          "on_time_rate": 0.69,
+          "rule": "ect",
+          "total_tardiness_min": 3755.0781115055315,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-regular-000006-00",
+          "makespan_min": 522.2912417255347,
+          "on_time_rate": 0.64,
+          "rule": "ect",
+          "total_tardiness_min": 4448.478845234051,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-regular-000007-00",
+          "makespan_min": 556.1190064508314,
+          "on_time_rate": 0.63,
+          "rule": "ect",
+          "total_tardiness_min": 5186.97452716935,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-regular-000008-00",
+          "makespan_min": 514.0498689413492,
+          "on_time_rate": 0.59,
+          "rule": "ect",
+          "total_tardiness_min": 5283.578870549982,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-regular-000009-00",
+          "makespan_min": 517.8367228661504,
+          "on_time_rate": 0.7,
+          "rule": "ect",
+          "total_tardiness_min": 3080.3169083297116,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-regular-000010-00",
+          "makespan_min": 527.4590358155111,
+          "on_time_rate": 0.54,
+          "rule": "ect",
+          "total_tardiness_min": 5886.824920026749,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-regular-000011-00",
+          "makespan_min": 569.010119730691,
+          "on_time_rate": 0.47,
+          "rule": "ect",
+          "total_tardiness_min": 8603.538184948979,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-regular-000012-00",
+          "makespan_min": 531.9270805975185,
+          "on_time_rate": 0.74,
+          "rule": "ect",
+          "total_tardiness_min": 2323.029548016031,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-regular-000013-00",
+          "makespan_min": 500.6940986560274,
+          "on_time_rate": 0.72,
+          "rule": "ect",
+          "total_tardiness_min": 4299.067244023112,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-regular-000014-00",
+          "makespan_min": 527.7716550661071,
+          "on_time_rate": 0.65,
+          "rule": "ect",
+          "total_tardiness_min": 4282.249648915334,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-regular-000015-00",
+          "makespan_min": 523.0336236754165,
+          "on_time_rate": 0.51,
+          "rule": "ect",
+          "total_tardiness_min": 5820.510622439141,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-regular-000016-00",
+          "makespan_min": 576.5401869167671,
+          "on_time_rate": 0.55,
+          "rule": "ect",
+          "total_tardiness_min": 4902.323924458279,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-urgent-000000-00",
+          "makespan_min": 505.1256148035097,
+          "on_time_rate": 0.43,
+          "rule": "ect",
+          "total_tardiness_min": 8008.679501188166,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-urgent-000001-00",
+          "makespan_min": 532.9475039032303,
+          "on_time_rate": 0.45,
+          "rule": "ect",
+          "total_tardiness_min": 8135.347114504192,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-urgent-000002-00",
+          "makespan_min": 539.4245336343466,
+          "on_time_rate": 0.51,
+          "rule": "ect",
+          "total_tardiness_min": 7487.4872257702855,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-urgent-000003-00",
+          "makespan_min": 540.0007444036087,
+          "on_time_rate": 0.44,
+          "rule": "ect",
+          "total_tardiness_min": 8186.90754246315,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-urgent-000004-00",
+          "makespan_min": 534.5833975948333,
+          "on_time_rate": 0.46,
+          "rule": "ect",
+          "total_tardiness_min": 8674.896479141744,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-urgent-000005-00",
+          "makespan_min": 578.6764657774994,
+          "on_time_rate": 0.46,
+          "rule": "ect",
+          "total_tardiness_min": 8364.70613492922,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-urgent-000006-00",
+          "makespan_min": 534.9659497896398,
+          "on_time_rate": 0.52,
+          "rule": "ect",
+          "total_tardiness_min": 6428.957460818056,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-urgent-000007-00",
+          "makespan_min": 556.3994905820048,
+          "on_time_rate": 0.45,
+          "rule": "ect",
+          "total_tardiness_min": 8883.104216164498,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-urgent-000008-00",
+          "makespan_min": 540.1404359016758,
+          "on_time_rate": 0.44,
+          "rule": "ect",
+          "total_tardiness_min": 8807.1723975805,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-urgent-000009-00",
+          "makespan_min": 552.4968996411168,
+          "on_time_rate": 0.46,
+          "rule": "ect",
+          "total_tardiness_min": 9418.02405162611,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-urgent-000010-00",
+          "makespan_min": 512.7573626178846,
+          "on_time_rate": 0.39,
+          "rule": "ect",
+          "total_tardiness_min": 9064.090487021975,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-urgent-000011-00",
+          "makespan_min": 525.6640960101284,
+          "on_time_rate": 0.48,
+          "rule": "ect",
+          "total_tardiness_min": 8553.790980954083,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-urgent-000012-00",
+          "makespan_min": 515.5505834669691,
+          "on_time_rate": 0.47,
+          "rule": "ect",
+          "total_tardiness_min": 9011.020144917162,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-urgent-000013-00",
+          "makespan_min": 553.170833209264,
+          "on_time_rate": 0.45,
+          "rule": "ect",
+          "total_tardiness_min": 7475.028640627347,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-urgent-000014-00",
+          "makespan_min": 530.9003542170199,
+          "on_time_rate": 0.48,
+          "rule": "ect",
+          "total_tardiness_min": 6667.259337959279,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-urgent-000015-00",
+          "makespan_min": 514.4655301520226,
+          "on_time_rate": 0.48,
+          "rule": "ect",
+          "total_tardiness_min": 7305.2720487435845,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-high_load-000000-00",
+          "makespan_min": 506.3301830251611,
+          "on_time_rate": 0.6333333333333333,
+          "rule": "ect",
+          "total_tardiness_min": 2218.4022846671132,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-high_load-000001-00",
+          "makespan_min": 487.43674849311526,
+          "on_time_rate": 0.6833333333333333,
+          "rule": "ect",
+          "total_tardiness_min": 2420.496817920687,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-high_load-000002-00",
+          "makespan_min": 515.1728215713722,
+          "on_time_rate": 0.6666666666666666,
+          "rule": "ect",
+          "total_tardiness_min": 2506.2698735574386,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-high_load-000003-00",
+          "makespan_min": 476.31127547483874,
+          "on_time_rate": 0.7666666666666667,
+          "rule": "ect",
+          "total_tardiness_min": 2479.8265248534362,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-high_load-000004-00",
+          "makespan_min": 460.96462063797594,
+          "on_time_rate": 0.7166666666666667,
+          "rule": "ect",
+          "total_tardiness_min": 1548.2323195212043,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-high_load-000005-00",
+          "makespan_min": 503.0715467441381,
+          "on_time_rate": 0.6333333333333333,
+          "rule": "ect",
+          "total_tardiness_min": 3254.687010465892,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-high_load-000006-00",
+          "makespan_min": 483.7249534709184,
+          "on_time_rate": 0.6333333333333333,
+          "rule": "ect",
+          "total_tardiness_min": 2883.139716138692,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-high_load-000007-00",
+          "makespan_min": 487.5029530581937,
+          "on_time_rate": 0.6833333333333333,
+          "rule": "ect",
+          "total_tardiness_min": 1935.9814182032383,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-high_load-000008-00",
+          "makespan_min": 471.17029141266516,
+          "on_time_rate": 0.55,
+          "rule": "ect",
+          "total_tardiness_min": 3760.6376441863413,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-high_load-000009-00",
+          "makespan_min": 459.7763208560342,
+          "on_time_rate": 0.7,
+          "rule": "ect",
+          "total_tardiness_min": 2602.4447628388452,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-high_load-000010-00",
+          "makespan_min": 515.3681152861177,
+          "on_time_rate": 0.7166666666666667,
+          "rule": "ect",
+          "total_tardiness_min": 2103.6172464581664,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-high_load-000011-00",
+          "makespan_min": 476.0836506856665,
+          "on_time_rate": 0.8333333333333334,
+          "rule": "ect",
+          "total_tardiness_min": 1564.0865133257375,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-high_load-000012-00",
+          "makespan_min": 488.30312683846455,
+          "on_time_rate": 0.7333333333333333,
+          "rule": "ect",
+          "total_tardiness_min": 1961.475598447558,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-high_load-000013-00",
+          "makespan_min": 462.22831796613696,
+          "on_time_rate": 0.6166666666666667,
+          "rule": "ect",
+          "total_tardiness_min": 3361.3152519274477,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-high_load-000014-00",
+          "makespan_min": 531.8483047506879,
+          "on_time_rate": 0.6333333333333333,
+          "rule": "ect",
+          "total_tardiness_min": 2624.257101884,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-high_load-000015-00",
+          "makespan_min": 433.5578872388926,
+          "on_time_rate": 0.5333333333333333,
+          "rule": "ect",
+          "total_tardiness_min": 3478.5980075168313,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-regular-000000-00",
+          "makespan_min": 347.08371243125356,
+          "on_time_rate": 0.75,
+          "rule": "ect",
+          "total_tardiness_min": 1019.5597559883545,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-regular-000001-00",
+          "makespan_min": 297.5314500333645,
+          "on_time_rate": 0.7833333333333333,
+          "rule": "ect",
+          "total_tardiness_min": 721.3331814281647,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-regular-000002-00",
+          "makespan_min": 326.9497611452633,
+          "on_time_rate": 0.6166666666666667,
+          "rule": "ect",
+          "total_tardiness_min": 1702.3101638505982,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-regular-000003-00",
+          "makespan_min": 320.8365897797727,
+          "on_time_rate": 0.8,
+          "rule": "ect",
+          "total_tardiness_min": 866.8652357181153,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-regular-000004-00",
+          "makespan_min": 315.0024444489092,
+          "on_time_rate": 0.8666666666666667,
+          "rule": "ect",
+          "total_tardiness_min": 639.8513537553749,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-regular-000005-00",
+          "makespan_min": 338.58376318778437,
+          "on_time_rate": 0.8,
+          "rule": "ect",
+          "total_tardiness_min": 802.2573725531436,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-regular-000006-00",
+          "makespan_min": 373.77733016211255,
+          "on_time_rate": 0.7833333333333333,
+          "rule": "ect",
+          "total_tardiness_min": 1266.3452874563336,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-regular-000007-00",
+          "makespan_min": 335.1996886516572,
+          "on_time_rate": 0.7666666666666667,
+          "rule": "ect",
+          "total_tardiness_min": 1128.6515679434783,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-regular-000008-00",
+          "makespan_min": 330.38762477585215,
+          "on_time_rate": 0.7833333333333333,
+          "rule": "ect",
+          "total_tardiness_min": 718.9666164781925,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-regular-000009-00",
+          "makespan_min": 321.7254800798487,
+          "on_time_rate": 0.85,
+          "rule": "ect",
+          "total_tardiness_min": 801.9759698393021,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-regular-000010-00",
+          "makespan_min": 330.6799116143441,
+          "on_time_rate": 0.8166666666666667,
+          "rule": "ect",
+          "total_tardiness_min": 688.0339801324935,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-regular-000011-00",
+          "makespan_min": 328.3508316059973,
+          "on_time_rate": 0.8,
+          "rule": "ect",
+          "total_tardiness_min": 1051.2194048525746,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-regular-000012-00",
+          "makespan_min": 325.70398611442766,
+          "on_time_rate": 0.8333333333333334,
+          "rule": "ect",
+          "total_tardiness_min": 472.225018729536,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-regular-000013-00",
+          "makespan_min": 322.82169695905276,
+          "on_time_rate": 0.7833333333333333,
+          "rule": "ect",
+          "total_tardiness_min": 860.5959896743245,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-regular-000014-00",
+          "makespan_min": 294.5520861912837,
+          "on_time_rate": 0.8,
+          "rule": "ect",
+          "total_tardiness_min": 774.5073088396609,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-regular-000015-00",
+          "makespan_min": 318.92204292923793,
+          "on_time_rate": 0.8666666666666667,
+          "rule": "ect",
+          "total_tardiness_min": 357.3683600765137,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-regular-000016-00",
+          "makespan_min": 314.13468953706877,
+          "on_time_rate": 0.8833333333333333,
+          "rule": "ect",
+          "total_tardiness_min": 480.17398985593456,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-urgent-000000-00",
+          "makespan_min": 307.3502803651674,
+          "on_time_rate": 0.5833333333333334,
+          "rule": "ect",
+          "total_tardiness_min": 1987.998154227388,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-urgent-000001-00",
+          "makespan_min": 345.0590019549654,
+          "on_time_rate": 0.5333333333333333,
+          "rule": "ect",
+          "total_tardiness_min": 2139.215514794683,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-urgent-000002-00",
+          "makespan_min": 337.50398762791997,
+          "on_time_rate": 0.6166666666666667,
+          "rule": "ect",
+          "total_tardiness_min": 1625.2962613792822,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-urgent-000003-00",
+          "makespan_min": 330.8061303636297,
+          "on_time_rate": 0.65,
+          "rule": "ect",
+          "total_tardiness_min": 2216.841056791984,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-urgent-000004-00",
+          "makespan_min": 322.16149674824914,
+          "on_time_rate": 0.6166666666666667,
+          "rule": "ect",
+          "total_tardiness_min": 1955.2106895938743,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-urgent-000005-00",
+          "makespan_min": 317.5959896831828,
+          "on_time_rate": 0.6333333333333333,
+          "rule": "ect",
+          "total_tardiness_min": 2138.149878268492,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-urgent-000006-00",
+          "makespan_min": 349.05960109533925,
+          "on_time_rate": 0.65,
+          "rule": "ect",
+          "total_tardiness_min": 1360.2156970203662,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-urgent-000007-00",
+          "makespan_min": 337.72473384957914,
+          "on_time_rate": 0.55,
+          "rule": "ect",
+          "total_tardiness_min": 2034.2019517378062,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-urgent-000008-00",
+          "makespan_min": 354.13864775701603,
+          "on_time_rate": 0.5166666666666667,
+          "rule": "ect",
+          "total_tardiness_min": 2600.588324343892,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-urgent-000009-00",
+          "makespan_min": 354.2516849601873,
+          "on_time_rate": 0.75,
+          "rule": "ect",
+          "total_tardiness_min": 1689.3585929980825,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-urgent-000010-00",
+          "makespan_min": 306.7291520618118,
+          "on_time_rate": 0.7,
+          "rule": "ect",
+          "total_tardiness_min": 1375.6762561823937,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-urgent-000011-00",
+          "makespan_min": 303.95002294648435,
+          "on_time_rate": 0.6666666666666666,
+          "rule": "ect",
+          "total_tardiness_min": 1157.301754652718,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-urgent-000012-00",
+          "makespan_min": 302.75945920195994,
+          "on_time_rate": 0.5,
+          "rule": "ect",
+          "total_tardiness_min": 2281.687824683026,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-urgent-000013-00",
+          "makespan_min": 342.8421201950445,
+          "on_time_rate": 0.6166666666666667,
+          "rule": "ect",
+          "total_tardiness_min": 2396.25898029477,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-urgent-000014-00",
+          "makespan_min": 311.1526754446206,
+          "on_time_rate": 0.5166666666666667,
+          "rule": "ect",
+          "total_tardiness_min": 1883.190356304717,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-urgent-000015-00",
+          "makespan_min": 342.14295518452633,
+          "on_time_rate": 0.65,
+          "rule": "ect",
+          "total_tardiness_min": 1375.352022832502,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-urgent-000016-00",
+          "makespan_min": 323.11117759322406,
+          "on_time_rate": 0.5,
+          "rule": "ect",
+          "total_tardiness_min": 2577.399436703204,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-high_load-000000-00",
+          "makespan_min": 649.8773638093683,
+          "on_time_rate": 0.4875,
+          "rule": "ect",
+          "total_tardiness_min": 6187.907756287501,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-high_load-000001-00",
+          "makespan_min": 609.0222365896508,
+          "on_time_rate": 0.5,
+          "rule": "ect",
+          "total_tardiness_min": 5620.797064712955,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-high_load-000002-00",
+          "makespan_min": 624.1371988503877,
+          "on_time_rate": 0.525,
+          "rule": "ect",
+          "total_tardiness_min": 6067.869823493726,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-high_load-000003-00",
+          "makespan_min": 660.5430478367432,
+          "on_time_rate": 0.5625,
+          "rule": "ect",
+          "total_tardiness_min": 5586.354207717867,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-high_load-000004-00",
+          "makespan_min": 601.2285591872886,
+          "on_time_rate": 0.5625,
+          "rule": "ect",
+          "total_tardiness_min": 5510.992720758184,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-high_load-000005-00",
+          "makespan_min": 592.1739126301761,
+          "on_time_rate": 0.5,
+          "rule": "ect",
+          "total_tardiness_min": 6619.692490113663,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-high_load-000006-00",
+          "makespan_min": 653.9425532180389,
+          "on_time_rate": 0.6125,
+          "rule": "ect",
+          "total_tardiness_min": 4118.9654544871455,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-high_load-000007-00",
+          "makespan_min": 621.0715606792505,
+          "on_time_rate": 0.625,
+          "rule": "ect",
+          "total_tardiness_min": 6177.687559314038,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-high_load-000008-00",
+          "makespan_min": 636.1741600481864,
+          "on_time_rate": 0.6,
+          "rule": "ect",
+          "total_tardiness_min": 5614.389383648542,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-high_load-000009-00",
+          "makespan_min": 634.03764768924,
+          "on_time_rate": 0.6125,
+          "rule": "ect",
+          "total_tardiness_min": 5784.55302330161,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-high_load-000010-00",
+          "makespan_min": 618.8823021980531,
+          "on_time_rate": 0.5625,
+          "rule": "ect",
+          "total_tardiness_min": 6435.817057510485,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-high_load-000011-00",
+          "makespan_min": 600.5210866753722,
+          "on_time_rate": 0.625,
+          "rule": "ect",
+          "total_tardiness_min": 4929.179518717414,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-high_load-000012-00",
+          "makespan_min": 635.0365073310876,
+          "on_time_rate": 0.575,
+          "rule": "ect",
+          "total_tardiness_min": 7060.939611949725,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-high_load-000013-00",
+          "makespan_min": 676.2950827760194,
+          "on_time_rate": 0.5125,
+          "rule": "ect",
+          "total_tardiness_min": 8525.524709993759,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-high_load-000014-00",
+          "makespan_min": 628.4912472016359,
+          "on_time_rate": 0.5125,
+          "rule": "ect",
+          "total_tardiness_min": 6807.223580079195,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-high_load-000015-00",
+          "makespan_min": 613.0711225183373,
+          "on_time_rate": 0.675,
+          "rule": "ect",
+          "total_tardiness_min": 4998.493243109338,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-high_load-000016-00",
+          "makespan_min": 614.7059810453139,
+          "on_time_rate": 0.65,
+          "rule": "ect",
+          "total_tardiness_min": 4777.028301167421,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-regular-000000-00",
+          "makespan_min": 464.60994915952557,
+          "on_time_rate": 0.7375,
+          "rule": "ect",
+          "total_tardiness_min": 2411.5116581324364,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-regular-000001-00",
+          "makespan_min": 412.3283925134401,
+          "on_time_rate": 0.7375,
+          "rule": "ect",
+          "total_tardiness_min": 1661.795594369211,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-regular-000002-00",
+          "makespan_min": 442.63599448773914,
+          "on_time_rate": 0.7125,
+          "rule": "ect",
+          "total_tardiness_min": 2389.0355422436523,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-regular-000003-00",
+          "makespan_min": 465.9889162581011,
+          "on_time_rate": 0.5375,
+          "rule": "ect",
+          "total_tardiness_min": 3487.4872085485094,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-regular-000004-00",
+          "makespan_min": 421.54146770162936,
+          "on_time_rate": 0.65,
+          "rule": "ect",
+          "total_tardiness_min": 2204.480604029679,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-regular-000005-00",
+          "makespan_min": 465.34159890087534,
+          "on_time_rate": 0.7625,
+          "rule": "ect",
+          "total_tardiness_min": 2376.5603365839725,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-regular-000006-00",
+          "makespan_min": 427.14558408757983,
+          "on_time_rate": 0.7,
+          "rule": "ect",
+          "total_tardiness_min": 2638.829843927989,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-regular-000007-00",
+          "makespan_min": 436.30751914299555,
+          "on_time_rate": 0.6125,
+          "rule": "ect",
+          "total_tardiness_min": 3037.8766616932944,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-regular-000008-00",
+          "makespan_min": 426.7244045231857,
+          "on_time_rate": 0.725,
+          "rule": "ect",
+          "total_tardiness_min": 2576.3675585438514,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-regular-000009-00",
+          "makespan_min": 416.1476490308536,
+          "on_time_rate": 0.6875,
+          "rule": "ect",
+          "total_tardiness_min": 2144.530512240728,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-regular-000010-00",
+          "makespan_min": 436.6426402541402,
+          "on_time_rate": 0.7,
+          "rule": "ect",
+          "total_tardiness_min": 3390.1813825239824,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-regular-000011-00",
+          "makespan_min": 410.6173638267621,
+          "on_time_rate": 0.6625,
+          "rule": "ect",
+          "total_tardiness_min": 2073.6493909590836,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-regular-000012-00",
+          "makespan_min": 430.75040646715894,
+          "on_time_rate": 0.65,
+          "rule": "ect",
+          "total_tardiness_min": 3516.3970721892792,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-regular-000013-00",
+          "makespan_min": 447.7407782642698,
+          "on_time_rate": 0.7125,
+          "rule": "ect",
+          "total_tardiness_min": 3113.205836061348,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-regular-000014-00",
+          "makespan_min": 419.79335773092265,
+          "on_time_rate": 0.7375,
+          "rule": "ect",
+          "total_tardiness_min": 1900.6875371811127,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-regular-000015-00",
+          "makespan_min": 405.36472564984814,
+          "on_time_rate": 0.6,
+          "rule": "ect",
+          "total_tardiness_min": 3467.1345094315875,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-urgent-000000-00",
+          "makespan_min": 416.55513697506217,
+          "on_time_rate": 0.5125,
+          "rule": "ect",
+          "total_tardiness_min": 4650.820377121609,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-urgent-000001-00",
+          "makespan_min": 401.8929874436849,
+          "on_time_rate": 0.4875,
+          "rule": "ect",
+          "total_tardiness_min": 4612.38743220342,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-urgent-000002-00",
+          "makespan_min": 445.5547006539407,
+          "on_time_rate": 0.4625,
+          "rule": "ect",
+          "total_tardiness_min": 4974.388758937369,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-urgent-000003-00",
+          "makespan_min": 436.4940608022178,
+          "on_time_rate": 0.5375,
+          "rule": "ect",
+          "total_tardiness_min": 4291.672026211202,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-urgent-000004-00",
+          "makespan_min": 432.8864880282675,
+          "on_time_rate": 0.5875,
+          "rule": "ect",
+          "total_tardiness_min": 3085.0485900560243,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-urgent-000005-00",
+          "makespan_min": 434.0470882625282,
+          "on_time_rate": 0.55,
+          "rule": "ect",
+          "total_tardiness_min": 4220.634891524247,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-urgent-000006-00",
+          "makespan_min": 431.6913786370722,
+          "on_time_rate": 0.5625,
+          "rule": "ect",
+          "total_tardiness_min": 3066.901410078449,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-urgent-000007-00",
+          "makespan_min": 478.9457032065659,
+          "on_time_rate": 0.6625,
+          "rule": "ect",
+          "total_tardiness_min": 2861.775754039352,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-urgent-000008-00",
+          "makespan_min": 411.78365554312484,
+          "on_time_rate": 0.45,
+          "rule": "ect",
+          "total_tardiness_min": 4095.752300830164,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-urgent-000009-00",
+          "makespan_min": 410.39370434196434,
+          "on_time_rate": 0.5125,
+          "rule": "ect",
+          "total_tardiness_min": 4175.259092901433,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-urgent-000010-00",
+          "makespan_min": 432.2334336092041,
+          "on_time_rate": 0.4875,
+          "rule": "ect",
+          "total_tardiness_min": 4496.6351307726145,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-urgent-000011-00",
+          "makespan_min": 423.4386711785032,
+          "on_time_rate": 0.65,
+          "rule": "ect",
+          "total_tardiness_min": 2561.2995703562137,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-urgent-000012-00",
+          "makespan_min": 410.9176934006959,
+          "on_time_rate": 0.4875,
+          "rule": "ect",
+          "total_tardiness_min": 5115.361530120204,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-urgent-000013-00",
+          "makespan_min": 431.69863496347006,
+          "on_time_rate": 0.5,
+          "rule": "ect",
+          "total_tardiness_min": 5035.180126805819,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-urgent-000014-00",
+          "makespan_min": 418.30839027018743,
+          "on_time_rate": 0.525,
+          "rule": "ect",
+          "total_tardiness_min": 4313.886811581257,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-urgent-000015-00",
+          "makespan_min": 422.290901133809,
+          "on_time_rate": 0.5,
+          "rule": "ect",
+          "total_tardiness_min": 3933.8703575480877,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-urgent-000016-00",
+          "makespan_min": 430.49960349297567,
+          "on_time_rate": 0.6875,
+          "rule": "ect",
+          "total_tardiness_min": 2475.8758548416263,
+          "within_720": true
+        }
+      ],
+      "within_720_rate": 1.0
+    },
+    "edd": {
+      "days": 150,
+      "mean_total_tardiness_min": 3044.9700672963017,
+      "median_total_tardiness_min": 2084.600181963763,
+      "rows": [
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-high_load-000000-00",
+          "makespan_min": 654.8936373654053,
+          "on_time_rate": 0.29,
+          "rule": "edd",
+          "total_tardiness_min": 10044.93885045803,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-high_load-000001-00",
+          "makespan_min": 665.848163385087,
+          "on_time_rate": 0.42,
+          "rule": "edd",
+          "total_tardiness_min": 6822.306795485733,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-high_load-000002-00",
+          "makespan_min": 646.7731243662247,
+          "on_time_rate": 0.5,
+          "rule": "edd",
+          "total_tardiness_min": 6074.493367207333,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-high_load-000003-00",
+          "makespan_min": 659.868269834109,
+          "on_time_rate": 0.34,
+          "rule": "edd",
+          "total_tardiness_min": 8070.043433982798,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-high_load-000004-00",
+          "makespan_min": 662.4998942314396,
+          "on_time_rate": 0.58,
+          "rule": "edd",
+          "total_tardiness_min": 6031.49967076088,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-high_load-000005-00",
+          "makespan_min": 632.1003102283016,
+          "on_time_rate": 0.43,
+          "rule": "edd",
+          "total_tardiness_min": 5551.552265322171,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-high_load-000006-00",
+          "makespan_min": 634.7694143261995,
+          "on_time_rate": 0.33,
+          "rule": "edd",
+          "total_tardiness_min": 5851.759387832549,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-high_load-000007-00",
+          "makespan_min": 667.062340793064,
+          "on_time_rate": 0.41,
+          "rule": "edd",
+          "total_tardiness_min": 7291.053059431425,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-high_load-000008-00",
+          "makespan_min": 670.8478142466338,
+          "on_time_rate": 0.44,
+          "rule": "edd",
+          "total_tardiness_min": 7159.502733816122,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-high_load-000009-00",
+          "makespan_min": 661.3919775204586,
+          "on_time_rate": 0.49,
+          "rule": "edd",
+          "total_tardiness_min": 3428.4852121498097,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-high_load-000010-00",
+          "makespan_min": 652.1233202996857,
+          "on_time_rate": 0.45,
+          "rule": "edd",
+          "total_tardiness_min": 6858.327662241279,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-high_load-000011-00",
+          "makespan_min": 630.924589629423,
+          "on_time_rate": 0.4,
+          "rule": "edd",
+          "total_tardiness_min": 6226.254637526298,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-high_load-000012-00",
+          "makespan_min": 647.892119577582,
+          "on_time_rate": 0.41,
+          "rule": "edd",
+          "total_tardiness_min": 5395.778271166424,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-high_load-000013-00",
+          "makespan_min": 658.4996618051,
+          "on_time_rate": 0.36,
+          "rule": "edd",
+          "total_tardiness_min": 9136.959334941632,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-high_load-000014-00",
+          "makespan_min": 599.811868433706,
+          "on_time_rate": 0.52,
+          "rule": "edd",
+          "total_tardiness_min": 5984.865198744811,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-high_load-000015-00",
+          "makespan_min": 654.8976779971333,
+          "on_time_rate": 0.61,
+          "rule": "edd",
+          "total_tardiness_min": 1766.4686066069569,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-high_load-000016-00",
+          "makespan_min": 656.6070662053539,
+          "on_time_rate": 0.62,
+          "rule": "edd",
+          "total_tardiness_min": 2049.4883604697825,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-regular-000000-00",
+          "makespan_min": 566.5810942751159,
+          "on_time_rate": 0.85,
+          "rule": "edd",
+          "total_tardiness_min": 205.8114211255244,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-regular-000001-00",
+          "makespan_min": 534.2734449897853,
+          "on_time_rate": 0.64,
+          "rule": "edd",
+          "total_tardiness_min": 2396.1323410753816,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-regular-000002-00",
+          "makespan_min": 538.4563547625547,
+          "on_time_rate": 0.52,
+          "rule": "edd",
+          "total_tardiness_min": 4272.950708421231,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-regular-000003-00",
+          "makespan_min": 563.1986412157805,
+          "on_time_rate": 0.58,
+          "rule": "edd",
+          "total_tardiness_min": 3189.897319769994,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-regular-000004-00",
+          "makespan_min": 546.6906495491601,
+          "on_time_rate": 0.34,
+          "rule": "edd",
+          "total_tardiness_min": 7428.739184464665,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-regular-000005-00",
+          "makespan_min": 557.2984474326521,
+          "on_time_rate": 0.65,
+          "rule": "edd",
+          "total_tardiness_min": 755.1605650690459,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-regular-000006-00",
+          "makespan_min": 527.421990789242,
+          "on_time_rate": 0.62,
+          "rule": "edd",
+          "total_tardiness_min": 2945.2650130650673,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-regular-000007-00",
+          "makespan_min": 617.1861139122137,
+          "on_time_rate": 0.63,
+          "rule": "edd",
+          "total_tardiness_min": 3226.475040288229,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-regular-000008-00",
+          "makespan_min": 549.7584707822789,
+          "on_time_rate": 0.56,
+          "rule": "edd",
+          "total_tardiness_min": 3679.619415918692,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-regular-000009-00",
+          "makespan_min": 528.8815287296077,
+          "on_time_rate": 0.76,
+          "rule": "edd",
+          "total_tardiness_min": 1234.6660445054727,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-regular-000010-00",
+          "makespan_min": 568.0048227431805,
+          "on_time_rate": 0.49,
+          "rule": "edd",
+          "total_tardiness_min": 2413.0475395046988,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-regular-000011-00",
+          "makespan_min": 548.5907163190735,
+          "on_time_rate": 0.37,
+          "rule": "edd",
+          "total_tardiness_min": 8244.769300868918,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-regular-000012-00",
+          "makespan_min": 553.7754407682555,
+          "on_time_rate": 0.96,
+          "rule": "edd",
+          "total_tardiness_min": 69.7714577278025,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-regular-000013-00",
+          "makespan_min": 512.3939959547662,
+          "on_time_rate": 0.69,
+          "rule": "edd",
+          "total_tardiness_min": 1904.0504455517464,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-regular-000014-00",
+          "makespan_min": 579.0783685162764,
+          "on_time_rate": 0.63,
+          "rule": "edd",
+          "total_tardiness_min": 764.0546954254698,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-regular-000015-00",
+          "makespan_min": 528.7661779840297,
+          "on_time_rate": 0.52,
+          "rule": "edd",
+          "total_tardiness_min": 3762.794806534497,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-regular-000016-00",
+          "makespan_min": 603.3689966584437,
+          "on_time_rate": 0.57,
+          "rule": "edd",
+          "total_tardiness_min": 2684.9240407623874,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-urgent-000000-00",
+          "makespan_min": 550.5915962004905,
+          "on_time_rate": 0.4,
+          "rule": "edd",
+          "total_tardiness_min": 7395.608830964055,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-urgent-000001-00",
+          "makespan_min": 535.11716244859,
+          "on_time_rate": 0.3,
+          "rule": "edd",
+          "total_tardiness_min": 6489.863353261753,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-urgent-000002-00",
+          "makespan_min": 560.0633587889248,
+          "on_time_rate": 0.29,
+          "rule": "edd",
+          "total_tardiness_min": 5366.942483146734,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-urgent-000003-00",
+          "makespan_min": 547.0416104105815,
+          "on_time_rate": 0.41,
+          "rule": "edd",
+          "total_tardiness_min": 7965.822543480816,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-urgent-000004-00",
+          "makespan_min": 561.3255986253898,
+          "on_time_rate": 0.3,
+          "rule": "edd",
+          "total_tardiness_min": 8519.479100897934,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-urgent-000005-00",
+          "makespan_min": 592.91465564618,
+          "on_time_rate": 0.4,
+          "rule": "edd",
+          "total_tardiness_min": 8061.7358401356505,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-urgent-000006-00",
+          "makespan_min": 538.2770877332716,
+          "on_time_rate": 0.36,
+          "rule": "edd",
+          "total_tardiness_min": 4441.391169418461,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-urgent-000007-00",
+          "makespan_min": 571.1157039414835,
+          "on_time_rate": 0.27,
+          "rule": "edd",
+          "total_tardiness_min": 8591.817064264094,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-urgent-000008-00",
+          "makespan_min": 571.3260694778638,
+          "on_time_rate": 0.31,
+          "rule": "edd",
+          "total_tardiness_min": 8480.376577204925,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-urgent-000009-00",
+          "makespan_min": 559.1283350806641,
+          "on_time_rate": 0.34,
+          "rule": "edd",
+          "total_tardiness_min": 8659.597526416726,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-urgent-000010-00",
+          "makespan_min": 539.83489584939,
+          "on_time_rate": 0.3,
+          "rule": "edd",
+          "total_tardiness_min": 9099.577907304563,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-urgent-000011-00",
+          "makespan_min": 522.9235503205616,
+          "on_time_rate": 0.36,
+          "rule": "edd",
+          "total_tardiness_min": 6972.115431260824,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-urgent-000012-00",
+          "makespan_min": 537.8446201337453,
+          "on_time_rate": 0.42,
+          "rule": "edd",
+          "total_tardiness_min": 9238.603651479778,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-urgent-000013-00",
+          "makespan_min": 558.0165997749898,
+          "on_time_rate": 0.36,
+          "rule": "edd",
+          "total_tardiness_min": 7327.810247462994,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-urgent-000014-00",
+          "makespan_min": 545.5430035207312,
+          "on_time_rate": 0.41,
+          "rule": "edd",
+          "total_tardiness_min": 6676.743200754561,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-urgent-000015-00",
+          "makespan_min": 542.1763242148423,
+          "on_time_rate": 0.29,
+          "rule": "edd",
+          "total_tardiness_min": 6655.076965653793,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-high_load-000000-00",
+          "makespan_min": 502.30716697889835,
+          "on_time_rate": 0.6166666666666667,
+          "rule": "edd",
+          "total_tardiness_min": 1088.9798029697185,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-high_load-000001-00",
+          "makespan_min": 500.7822850627789,
+          "on_time_rate": 0.6333333333333333,
+          "rule": "edd",
+          "total_tardiness_min": 1511.4761666301013,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-high_load-000002-00",
+          "makespan_min": 509.9763547191552,
+          "on_time_rate": 0.5666666666666667,
+          "rule": "edd",
+          "total_tardiness_min": 1859.838025830029,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-high_load-000003-00",
+          "makespan_min": 464.90498135220145,
+          "on_time_rate": 0.75,
+          "rule": "edd",
+          "total_tardiness_min": 597.7663095241285,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-high_load-000004-00",
+          "makespan_min": 492.53667384254504,
+          "on_time_rate": 0.8833333333333333,
+          "rule": "edd",
+          "total_tardiness_min": 131.07263800640186,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-high_load-000005-00",
+          "makespan_min": 514.7211299073945,
+          "on_time_rate": 0.5333333333333333,
+          "rule": "edd",
+          "total_tardiness_min": 2365.4460376432844,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-high_load-000006-00",
+          "makespan_min": 501.0882745876669,
+          "on_time_rate": 0.6833333333333333,
+          "rule": "edd",
+          "total_tardiness_min": 1753.5284388468012,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-high_load-000007-00",
+          "makespan_min": 499.58164499211574,
+          "on_time_rate": 0.7166666666666667,
+          "rule": "edd",
+          "total_tardiness_min": 1037.1651754749296,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-high_load-000008-00",
+          "makespan_min": 492.3887907814172,
+          "on_time_rate": 0.55,
+          "rule": "edd",
+          "total_tardiness_min": 3066.5417089287125,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-high_load-000009-00",
+          "makespan_min": 480.2938687912998,
+          "on_time_rate": 0.6,
+          "rule": "edd",
+          "total_tardiness_min": 905.7126665013687,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-high_load-000010-00",
+          "makespan_min": 524.4152437050807,
+          "on_time_rate": 0.7333333333333333,
+          "rule": "edd",
+          "total_tardiness_min": 386.6906112964022,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-high_load-000011-00",
+          "makespan_min": 523.9400720732356,
+          "on_time_rate": 0.9666666666666667,
+          "rule": "edd",
+          "total_tardiness_min": 3.7373157017504184,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-high_load-000012-00",
+          "makespan_min": 504.6952513455301,
+          "on_time_rate": 0.7666666666666667,
+          "rule": "edd",
+          "total_tardiness_min": 281.47844549263806,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-high_load-000013-00",
+          "makespan_min": 481.557672885643,
+          "on_time_rate": 0.5666666666666667,
+          "rule": "edd",
+          "total_tardiness_min": 2362.938717328931,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-high_load-000014-00",
+          "makespan_min": 546.3761787536303,
+          "on_time_rate": 0.7833333333333333,
+          "rule": "edd",
+          "total_tardiness_min": 575.0705313914304,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-high_load-000015-00",
+          "makespan_min": 455.2808185079395,
+          "on_time_rate": 0.45,
+          "rule": "edd",
+          "total_tardiness_min": 2047.0368894731905,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-regular-000000-00",
+          "makespan_min": 339.40519500147127,
+          "on_time_rate": 1.0,
+          "rule": "edd",
+          "total_tardiness_min": 0.0,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-regular-000001-00",
+          "makespan_min": 305.222471049353,
+          "on_time_rate": 1.0,
+          "rule": "edd",
+          "total_tardiness_min": 0.0,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-regular-000002-00",
+          "makespan_min": 329.0152460637121,
+          "on_time_rate": 0.6333333333333333,
+          "rule": "edd",
+          "total_tardiness_min": 1151.2191746303736,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-regular-000003-00",
+          "makespan_min": 353.4056910382016,
+          "on_time_rate": 0.95,
+          "rule": "edd",
+          "total_tardiness_min": 28.91738589409772,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-regular-000004-00",
+          "makespan_min": 333.12426860286007,
+          "on_time_rate": 1.0,
+          "rule": "edd",
+          "total_tardiness_min": 0.0,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-regular-000005-00",
+          "makespan_min": 322.5186766976595,
+          "on_time_rate": 0.95,
+          "rule": "edd",
+          "total_tardiness_min": 88.32617876990489,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-regular-000006-00",
+          "makespan_min": 360.2500273559136,
+          "on_time_rate": 0.8666666666666667,
+          "rule": "edd",
+          "total_tardiness_min": 238.89346243029314,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-regular-000007-00",
+          "makespan_min": 334.5315009077611,
+          "on_time_rate": 0.9833333333333333,
+          "rule": "edd",
+          "total_tardiness_min": 2.7876915075344186,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-regular-000008-00",
+          "makespan_min": 332.9768192439413,
+          "on_time_rate": 0.9833333333333333,
+          "rule": "edd",
+          "total_tardiness_min": 10.738079404807166,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-regular-000009-00",
+          "makespan_min": 342.5972068637224,
+          "on_time_rate": 1.0,
+          "rule": "edd",
+          "total_tardiness_min": 0.0,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-regular-000010-00",
+          "makespan_min": 338.9449551284072,
+          "on_time_rate": 1.0,
+          "rule": "edd",
+          "total_tardiness_min": 0.0,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-regular-000011-00",
+          "makespan_min": 319.5455487298559,
+          "on_time_rate": 1.0,
+          "rule": "edd",
+          "total_tardiness_min": 0.0,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-regular-000012-00",
+          "makespan_min": 310.2976725457443,
+          "on_time_rate": 1.0,
+          "rule": "edd",
+          "total_tardiness_min": 0.0,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-regular-000013-00",
+          "makespan_min": 332.83566738555425,
+          "on_time_rate": 1.0,
+          "rule": "edd",
+          "total_tardiness_min": 0.0,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-regular-000014-00",
+          "makespan_min": 321.3056197857827,
+          "on_time_rate": 0.95,
+          "rule": "edd",
+          "total_tardiness_min": 59.5989392508159,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-regular-000015-00",
+          "makespan_min": 332.19025979174745,
+          "on_time_rate": 1.0,
+          "rule": "edd",
+          "total_tardiness_min": 0.0,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-regular-000016-00",
+          "makespan_min": 330.0646699528156,
+          "on_time_rate": 1.0,
+          "rule": "edd",
+          "total_tardiness_min": 0.0,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-urgent-000000-00",
+          "makespan_min": 329.0547971964931,
+          "on_time_rate": 0.6,
+          "rule": "edd",
+          "total_tardiness_min": 1398.0682393807165,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-urgent-000001-00",
+          "makespan_min": 337.7350813220729,
+          "on_time_rate": 0.5,
+          "rule": "edd",
+          "total_tardiness_min": 1815.656131488251,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-urgent-000002-00",
+          "makespan_min": 329.17048879391814,
+          "on_time_rate": 0.6333333333333333,
+          "rule": "edd",
+          "total_tardiness_min": 713.3765661225746,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-urgent-000003-00",
+          "makespan_min": 323.9677195712838,
+          "on_time_rate": 0.5833333333333334,
+          "rule": "edd",
+          "total_tardiness_min": 1619.2381606840904,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-urgent-000004-00",
+          "makespan_min": 337.5758687356998,
+          "on_time_rate": 0.5833333333333334,
+          "rule": "edd",
+          "total_tardiness_min": 1227.140344461487,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-urgent-000005-00",
+          "makespan_min": 324.6787161705621,
+          "on_time_rate": 0.5833333333333334,
+          "rule": "edd",
+          "total_tardiness_min": 1966.7168210972927,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-urgent-000006-00",
+          "makespan_min": 354.5586661550071,
+          "on_time_rate": 0.6833333333333333,
+          "rule": "edd",
+          "total_tardiness_min": 264.32021961677526,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-urgent-000007-00",
+          "makespan_min": 336.0913983454275,
+          "on_time_rate": 0.6,
+          "rule": "edd",
+          "total_tardiness_min": 837.4721109465067,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-urgent-000008-00",
+          "makespan_min": 350.28612489972807,
+          "on_time_rate": 0.45,
+          "rule": "edd",
+          "total_tardiness_min": 1917.4568689298094,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-urgent-000009-00",
+          "makespan_min": 366.9901382263853,
+          "on_time_rate": 0.9166666666666666,
+          "rule": "edd",
+          "total_tardiness_min": 84.37965030236433,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-urgent-000010-00",
+          "makespan_min": 337.15694649639664,
+          "on_time_rate": 0.7666666666666667,
+          "rule": "edd",
+          "total_tardiness_min": 210.99165155371014,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-urgent-000011-00",
+          "makespan_min": 318.12416271041707,
+          "on_time_rate": 0.8,
+          "rule": "edd",
+          "total_tardiness_min": 285.7081777299089,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-urgent-000012-00",
+          "makespan_min": 322.69921011511883,
+          "on_time_rate": 0.5,
+          "rule": "edd",
+          "total_tardiness_min": 1797.358120869073,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-urgent-000013-00",
+          "makespan_min": 357.1753537835147,
+          "on_time_rate": 0.5166666666666667,
+          "rule": "edd",
+          "total_tardiness_min": 1828.2097391808275,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-urgent-000014-00",
+          "makespan_min": 332.16995894764455,
+          "on_time_rate": 0.4166666666666667,
+          "rule": "edd",
+          "total_tardiness_min": 1185.5971956936628,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-urgent-000015-00",
+          "makespan_min": 330.12476568774997,
+          "on_time_rate": 0.6666666666666666,
+          "rule": "edd",
+          "total_tardiness_min": 577.9873327943935,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-urgent-000016-00",
+          "makespan_min": 323.38159480831877,
+          "on_time_rate": 0.5166666666666667,
+          "rule": "edd",
+          "total_tardiness_min": 2210.3553440163128,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-high_load-000000-00",
+          "makespan_min": 654.3708037429059,
+          "on_time_rate": 0.425,
+          "rule": "edd",
+          "total_tardiness_min": 4590.393854205884,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-high_load-000001-00",
+          "makespan_min": 693.8525711593915,
+          "on_time_rate": 0.475,
+          "rule": "edd",
+          "total_tardiness_min": 5232.568816101185,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-high_load-000002-00",
+          "makespan_min": 632.2801292401651,
+          "on_time_rate": 0.3875,
+          "rule": "edd",
+          "total_tardiness_min": 4876.4743570543815,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-high_load-000003-00",
+          "makespan_min": 679.8533656112476,
+          "on_time_rate": 0.5375,
+          "rule": "edd",
+          "total_tardiness_min": 4320.105858743602,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-high_load-000004-00",
+          "makespan_min": 609.425327864423,
+          "on_time_rate": 0.5125,
+          "rule": "edd",
+          "total_tardiness_min": 4465.972356285603,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-high_load-000005-00",
+          "makespan_min": 638.7917404151063,
+          "on_time_rate": 0.35,
+          "rule": "edd",
+          "total_tardiness_min": 5568.8352422515745,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-high_load-000006-00",
+          "makespan_min": 639.4011771270349,
+          "on_time_rate": 0.5625,
+          "rule": "edd",
+          "total_tardiness_min": 2146.64053310017,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-high_load-000007-00",
+          "makespan_min": 643.8603754720444,
+          "on_time_rate": 0.4375,
+          "rule": "edd",
+          "total_tardiness_min": 5028.552191246394,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-high_load-000008-00",
+          "makespan_min": 627.2716628103242,
+          "on_time_rate": 0.525,
+          "rule": "edd",
+          "total_tardiness_min": 4805.842882058194,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-high_load-000009-00",
+          "makespan_min": 666.1446557650071,
+          "on_time_rate": 0.5625,
+          "rule": "edd",
+          "total_tardiness_min": 4635.152204118481,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-high_load-000010-00",
+          "makespan_min": 635.5304914928267,
+          "on_time_rate": 0.4625,
+          "rule": "edd",
+          "total_tardiness_min": 6599.17497847653,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-high_load-000011-00",
+          "makespan_min": 660.156872563402,
+          "on_time_rate": 0.4625,
+          "rule": "edd",
+          "total_tardiness_min": 2152.3220612034875,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-high_load-000012-00",
+          "makespan_min": 650.85875638697,
+          "on_time_rate": 0.5,
+          "rule": "edd",
+          "total_tardiness_min": 4010.6030401991234,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-high_load-000013-00",
+          "makespan_min": 673.6312645523105,
+          "on_time_rate": 0.475,
+          "rule": "edd",
+          "total_tardiness_min": 8022.0856490535025,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-high_load-000014-00",
+          "makespan_min": 670.3314724774842,
+          "on_time_rate": 0.35,
+          "rule": "edd",
+          "total_tardiness_min": 6475.878442273459,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-high_load-000015-00",
+          "makespan_min": 661.1125951048903,
+          "on_time_rate": 0.7375,
+          "rule": "edd",
+          "total_tardiness_min": 1062.1612576084274,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-high_load-000016-00",
+          "makespan_min": 608.6638910511326,
+          "on_time_rate": 0.5,
+          "rule": "edd",
+          "total_tardiness_min": 1938.0322501297917,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-regular-000000-00",
+          "makespan_min": 469.0718421513269,
+          "on_time_rate": 0.8625,
+          "rule": "edd",
+          "total_tardiness_min": 250.88812044458393,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-regular-000001-00",
+          "makespan_min": 429.9658928014581,
+          "on_time_rate": 0.875,
+          "rule": "edd",
+          "total_tardiness_min": 218.65641349700343,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-regular-000002-00",
+          "makespan_min": 450.56103017203975,
+          "on_time_rate": 0.8375,
+          "rule": "edd",
+          "total_tardiness_min": 245.4307599168974,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-regular-000003-00",
+          "makespan_min": 460.74652587662945,
+          "on_time_rate": 0.5125,
+          "rule": "edd",
+          "total_tardiness_min": 1854.5682858455025,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-regular-000004-00",
+          "makespan_min": 433.9112987836244,
+          "on_time_rate": 0.675,
+          "rule": "edd",
+          "total_tardiness_min": 961.4996278520268,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-regular-000005-00",
+          "makespan_min": 483.1855413451379,
+          "on_time_rate": 0.9625,
+          "rule": "edd",
+          "total_tardiness_min": 50.54130799207928,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-regular-000006-00",
+          "makespan_min": 436.6398523699237,
+          "on_time_rate": 0.775,
+          "rule": "edd",
+          "total_tardiness_min": 390.12754946415924,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-regular-000007-00",
+          "makespan_min": 435.65982703894724,
+          "on_time_rate": 0.6,
+          "rule": "edd",
+          "total_tardiness_min": 2119.7120034577433,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-regular-000008-00",
+          "makespan_min": 441.13074535618506,
+          "on_time_rate": 0.675,
+          "rule": "edd",
+          "total_tardiness_min": 825.0438498593473,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-regular-000009-00",
+          "makespan_min": 416.1098510942337,
+          "on_time_rate": 0.7625,
+          "rule": "edd",
+          "total_tardiness_min": 425.22502863288355,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-regular-000010-00",
+          "makespan_min": 436.78700933888933,
+          "on_time_rate": 0.6125,
+          "rule": "edd",
+          "total_tardiness_min": 1543.1736828826233,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-regular-000011-00",
+          "makespan_min": 446.50424639445856,
+          "on_time_rate": 0.8375,
+          "rule": "edd",
+          "total_tardiness_min": 579.84040653591,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-regular-000012-00",
+          "makespan_min": 444.70461324343813,
+          "on_time_rate": 0.5625,
+          "rule": "edd",
+          "total_tardiness_min": 2289.0474912389236,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-regular-000013-00",
+          "makespan_min": 479.57526286652876,
+          "on_time_rate": 0.6,
+          "rule": "edd",
+          "total_tardiness_min": 1527.9103746171943,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-regular-000014-00",
+          "makespan_min": 444.835147689966,
+          "on_time_rate": 0.8625,
+          "rule": "edd",
+          "total_tardiness_min": 211.64339987570102,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-regular-000015-00",
+          "makespan_min": 424.82381334697925,
+          "on_time_rate": 0.5,
+          "rule": "edd",
+          "total_tardiness_min": 1758.2759384122824,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-urgent-000000-00",
+          "makespan_min": 437.92191309400596,
+          "on_time_rate": 0.425,
+          "rule": "edd",
+          "total_tardiness_min": 4193.318703109789,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-urgent-000001-00",
+          "makespan_min": 435.1502117477015,
+          "on_time_rate": 0.45,
+          "rule": "edd",
+          "total_tardiness_min": 3698.7348867524806,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-urgent-000002-00",
+          "makespan_min": 434.26256767920785,
+          "on_time_rate": 0.425,
+          "rule": "edd",
+          "total_tardiness_min": 4609.670240768866,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-urgent-000003-00",
+          "makespan_min": 443.3375179372634,
+          "on_time_rate": 0.4375,
+          "rule": "edd",
+          "total_tardiness_min": 3610.46706697979,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-urgent-000004-00",
+          "makespan_min": 453.0207678340141,
+          "on_time_rate": 0.7125,
+          "rule": "edd",
+          "total_tardiness_min": 756.7449791129784,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-urgent-000005-00",
+          "makespan_min": 447.02487936585396,
+          "on_time_rate": 0.5,
+          "rule": "edd",
+          "total_tardiness_min": 3403.35179730185,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-urgent-000006-00",
+          "makespan_min": 432.0245338438393,
+          "on_time_rate": 0.5875,
+          "rule": "edd",
+          "total_tardiness_min": 1991.259143570965,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-urgent-000007-00",
+          "makespan_min": 450.70350223798846,
+          "on_time_rate": 0.6375,
+          "rule": "edd",
+          "total_tardiness_min": 1569.4211746016636,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-urgent-000008-00",
+          "makespan_min": 425.23643396382727,
+          "on_time_rate": 0.3875,
+          "rule": "edd",
+          "total_tardiness_min": 3628.1468383789647,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-urgent-000009-00",
+          "makespan_min": 421.3562436781006,
+          "on_time_rate": 0.3625,
+          "rule": "edd",
+          "total_tardiness_min": 3652.509950372375,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-urgent-000010-00",
+          "makespan_min": 467.16592566135097,
+          "on_time_rate": 0.425,
+          "rule": "edd",
+          "total_tardiness_min": 3767.1061195936127,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-urgent-000011-00",
+          "makespan_min": 401.0048236668129,
+          "on_time_rate": 0.6375,
+          "rule": "edd",
+          "total_tardiness_min": 1256.7795281821057,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-urgent-000012-00",
+          "makespan_min": 457.8829414905907,
+          "on_time_rate": 0.3625,
+          "rule": "edd",
+          "total_tardiness_min": 4799.2550806395675,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-urgent-000013-00",
+          "makespan_min": 438.50117487684565,
+          "on_time_rate": 0.4625,
+          "rule": "edd",
+          "total_tardiness_min": 3464.5473912289317,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-urgent-000014-00",
+          "makespan_min": 448.4567297117329,
+          "on_time_rate": 0.4,
+          "rule": "edd",
+          "total_tardiness_min": 3511.185429876741,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-urgent-000015-00",
+          "makespan_min": 452.8354436371206,
+          "on_time_rate": 0.4625,
+          "rule": "edd",
+          "total_tardiness_min": 3105.033291143249,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-urgent-000016-00",
+          "makespan_min": 443.676903307617,
+          "on_time_rate": 0.875,
+          "rule": "edd",
+          "total_tardiness_min": 186.1371090707533,
+          "within_720": true
+        }
+      ],
+      "within_720_rate": 1.0
+    },
+    "min_slack": {
+      "days": 150,
+      "mean_total_tardiness_min": 3379.1262910786636,
+      "median_total_tardiness_min": 2345.9757484311067,
+      "rows": [
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-high_load-000000-00",
+          "makespan_min": 652.3219071609279,
+          "on_time_rate": 0.32,
+          "rule": "min_slack",
+          "total_tardiness_min": 10488.291434945482,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-high_load-000001-00",
+          "makespan_min": 664.2710228894517,
+          "on_time_rate": 0.4,
+          "rule": "min_slack",
+          "total_tardiness_min": 7614.724549133271,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-high_load-000002-00",
+          "makespan_min": 657.196357520191,
+          "on_time_rate": 0.48,
+          "rule": "min_slack",
+          "total_tardiness_min": 6729.6013644756895,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-high_load-000003-00",
+          "makespan_min": 671.7409992834531,
+          "on_time_rate": 0.33,
+          "rule": "min_slack",
+          "total_tardiness_min": 9157.137301250094,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-high_load-000004-00",
+          "makespan_min": 672.7285820772497,
+          "on_time_rate": 0.56,
+          "rule": "min_slack",
+          "total_tardiness_min": 6632.662159916666,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-high_load-000005-00",
+          "makespan_min": 645.1050432321232,
+          "on_time_rate": 0.38,
+          "rule": "min_slack",
+          "total_tardiness_min": 6622.606399987043,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-high_load-000006-00",
+          "makespan_min": 660.94131033439,
+          "on_time_rate": 0.32,
+          "rule": "min_slack",
+          "total_tardiness_min": 6703.7480117806535,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-high_load-000007-00",
+          "makespan_min": 697.1948427993846,
+          "on_time_rate": 0.39,
+          "rule": "min_slack",
+          "total_tardiness_min": 8216.345458336262,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-high_load-000008-00",
+          "makespan_min": 687.7798535287253,
+          "on_time_rate": 0.43,
+          "rule": "min_slack",
+          "total_tardiness_min": 7700.3868510985585,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-high_load-000009-00",
+          "makespan_min": 639.9979263016355,
+          "on_time_rate": 0.48,
+          "rule": "min_slack",
+          "total_tardiness_min": 3553.4712663139235,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-high_load-000010-00",
+          "makespan_min": 638.913477213779,
+          "on_time_rate": 0.39,
+          "rule": "min_slack",
+          "total_tardiness_min": 7262.900945317956,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-high_load-000011-00",
+          "makespan_min": 641.4829061470549,
+          "on_time_rate": 0.38,
+          "rule": "min_slack",
+          "total_tardiness_min": 6972.868991462248,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-high_load-000012-00",
+          "makespan_min": 658.0518830379098,
+          "on_time_rate": 0.38,
+          "rule": "min_slack",
+          "total_tardiness_min": 5743.260470396975,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-high_load-000013-00",
+          "makespan_min": 654.3965478799984,
+          "on_time_rate": 0.35,
+          "rule": "min_slack",
+          "total_tardiness_min": 9774.564421586909,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-high_load-000014-00",
+          "makespan_min": 626.4370513584258,
+          "on_time_rate": 0.48,
+          "rule": "min_slack",
+          "total_tardiness_min": 6612.1619204786075,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-high_load-000015-00",
+          "makespan_min": 650.5232068763631,
+          "on_time_rate": 0.61,
+          "rule": "min_slack",
+          "total_tardiness_min": 1974.7526165899587,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-high_load-000016-00",
+          "makespan_min": 669.1963706832355,
+          "on_time_rate": 0.6,
+          "rule": "min_slack",
+          "total_tardiness_min": 2375.6055461865976,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-regular-000000-00",
+          "makespan_min": 563.5769098606766,
+          "on_time_rate": 0.85,
+          "rule": "min_slack",
+          "total_tardiness_min": 221.74194394193216,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-regular-000001-00",
+          "makespan_min": 533.0154702131388,
+          "on_time_rate": 0.62,
+          "rule": "min_slack",
+          "total_tardiness_min": 2560.9906356959073,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-regular-000002-00",
+          "makespan_min": 539.9367698702196,
+          "on_time_rate": 0.53,
+          "rule": "min_slack",
+          "total_tardiness_min": 4462.220926467838,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-regular-000003-00",
+          "makespan_min": 576.691796501824,
+          "on_time_rate": 0.56,
+          "rule": "min_slack",
+          "total_tardiness_min": 3910.768908293756,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-regular-000004-00",
+          "makespan_min": 559.1703667111268,
+          "on_time_rate": 0.31,
+          "rule": "min_slack",
+          "total_tardiness_min": 8234.926404699374,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-regular-000005-00",
+          "makespan_min": 555.2496018996655,
+          "on_time_rate": 0.64,
+          "rule": "min_slack",
+          "total_tardiness_min": 888.5985343942987,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-regular-000006-00",
+          "makespan_min": 541.252211568456,
+          "on_time_rate": 0.6,
+          "rule": "min_slack",
+          "total_tardiness_min": 3316.565362340676,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-regular-000007-00",
+          "makespan_min": 610.7488793852743,
+          "on_time_rate": 0.66,
+          "rule": "min_slack",
+          "total_tardiness_min": 3953.361081450498,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-regular-000008-00",
+          "makespan_min": 547.3835175208495,
+          "on_time_rate": 0.58,
+          "rule": "min_slack",
+          "total_tardiness_min": 3914.8495400709317,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-regular-000009-00",
+          "makespan_min": 554.3423940912128,
+          "on_time_rate": 0.68,
+          "rule": "min_slack",
+          "total_tardiness_min": 1808.6653161266909,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-regular-000010-00",
+          "makespan_min": 582.5634870609223,
+          "on_time_rate": 0.48,
+          "rule": "min_slack",
+          "total_tardiness_min": 2688.1639748913367,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-regular-000011-00",
+          "makespan_min": 567.1142611130676,
+          "on_time_rate": 0.37,
+          "rule": "min_slack",
+          "total_tardiness_min": 8672.47629087589,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-regular-000012-00",
+          "makespan_min": 546.5433243489862,
+          "on_time_rate": 0.95,
+          "rule": "min_slack",
+          "total_tardiness_min": 62.483084866550485,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-regular-000013-00",
+          "makespan_min": 515.4837729380897,
+          "on_time_rate": 0.69,
+          "rule": "min_slack",
+          "total_tardiness_min": 2208.7656633252577,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-regular-000014-00",
+          "makespan_min": 571.1032649227905,
+          "on_time_rate": 0.62,
+          "rule": "min_slack",
+          "total_tardiness_min": 910.1215594053476,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-regular-000015-00",
+          "makespan_min": 534.5015320016844,
+          "on_time_rate": 0.5,
+          "rule": "min_slack",
+          "total_tardiness_min": 3944.65208742323,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-regular-000016-00",
+          "makespan_min": 614.6847515496703,
+          "on_time_rate": 0.58,
+          "rule": "min_slack",
+          "total_tardiness_min": 3111.6182079227115,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-urgent-000000-00",
+          "makespan_min": 549.5162256055689,
+          "on_time_rate": 0.36,
+          "rule": "min_slack",
+          "total_tardiness_min": 8286.982971482847,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-urgent-000001-00",
+          "makespan_min": 539.2070034287187,
+          "on_time_rate": 0.28,
+          "rule": "min_slack",
+          "total_tardiness_min": 7100.655533938561,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-urgent-000002-00",
+          "makespan_min": 556.9727582987447,
+          "on_time_rate": 0.26,
+          "rule": "min_slack",
+          "total_tardiness_min": 5729.712569026387,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-urgent-000003-00",
+          "makespan_min": 575.2889426253065,
+          "on_time_rate": 0.39,
+          "rule": "min_slack",
+          "total_tardiness_min": 8926.823243575229,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-urgent-000004-00",
+          "makespan_min": 556.5235893466083,
+          "on_time_rate": 0.3,
+          "rule": "min_slack",
+          "total_tardiness_min": 9138.418890999006,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-urgent-000005-00",
+          "makespan_min": 588.6764190886073,
+          "on_time_rate": 0.34,
+          "rule": "min_slack",
+          "total_tardiness_min": 8684.664134003513,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-urgent-000006-00",
+          "makespan_min": 561.554708583612,
+          "on_time_rate": 0.34,
+          "rule": "min_slack",
+          "total_tardiness_min": 5486.415346208645,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-urgent-000007-00",
+          "makespan_min": 581.7568472774813,
+          "on_time_rate": 0.23,
+          "rule": "min_slack",
+          "total_tardiness_min": 9202.08709248828,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-urgent-000008-00",
+          "makespan_min": 591.8379365036743,
+          "on_time_rate": 0.31,
+          "rule": "min_slack",
+          "total_tardiness_min": 9906.832958061857,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-urgent-000009-00",
+          "makespan_min": 574.0813198406315,
+          "on_time_rate": 0.33,
+          "rule": "min_slack",
+          "total_tardiness_min": 9133.088721508982,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-urgent-000010-00",
+          "makespan_min": 551.994580933414,
+          "on_time_rate": 0.29,
+          "rule": "min_slack",
+          "total_tardiness_min": 10121.552218639084,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-urgent-000011-00",
+          "makespan_min": 530.137339145645,
+          "on_time_rate": 0.34,
+          "rule": "min_slack",
+          "total_tardiness_min": 7449.712559394052,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-urgent-000012-00",
+          "makespan_min": 558.255946601241,
+          "on_time_rate": 0.37,
+          "rule": "min_slack",
+          "total_tardiness_min": 10638.914619764004,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-urgent-000013-00",
+          "makespan_min": 579.6054537898198,
+          "on_time_rate": 0.35,
+          "rule": "min_slack",
+          "total_tardiness_min": 7990.539412995267,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-urgent-000014-00",
+          "makespan_min": 551.6518918582067,
+          "on_time_rate": 0.4,
+          "rule": "min_slack",
+          "total_tardiness_min": 7259.714897001157,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-100-urgent-000015-00",
+          "makespan_min": 547.7608422014218,
+          "on_time_rate": 0.29,
+          "rule": "min_slack",
+          "total_tardiness_min": 7317.515779304896,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-high_load-000000-00",
+          "makespan_min": 496.17172469169634,
+          "on_time_rate": 0.6166666666666667,
+          "rule": "min_slack",
+          "total_tardiness_min": 1144.3581913578155,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-high_load-000001-00",
+          "makespan_min": 518.1730725821989,
+          "on_time_rate": 0.6,
+          "rule": "min_slack",
+          "total_tardiness_min": 1888.1211432988762,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-high_load-000002-00",
+          "makespan_min": 498.5562859037783,
+          "on_time_rate": 0.55,
+          "rule": "min_slack",
+          "total_tardiness_min": 2107.0846393212523,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-high_load-000003-00",
+          "makespan_min": 458.12130182518735,
+          "on_time_rate": 0.7333333333333333,
+          "rule": "min_slack",
+          "total_tardiness_min": 506.33965194152483,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-high_load-000004-00",
+          "makespan_min": 510.7840957494011,
+          "on_time_rate": 0.8666666666666667,
+          "rule": "min_slack",
+          "total_tardiness_min": 166.9098874959931,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-high_load-000005-00",
+          "makespan_min": 518.2932575521896,
+          "on_time_rate": 0.5166666666666667,
+          "rule": "min_slack",
+          "total_tardiness_min": 2455.177348444838,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-high_load-000006-00",
+          "makespan_min": 514.5640715299514,
+          "on_time_rate": 0.6833333333333333,
+          "rule": "min_slack",
+          "total_tardiness_min": 1835.3554930863465,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-high_load-000007-00",
+          "makespan_min": 510.82040132058313,
+          "on_time_rate": 0.65,
+          "rule": "min_slack",
+          "total_tardiness_min": 1192.6849821397605,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-high_load-000008-00",
+          "makespan_min": 494.5897108553637,
+          "on_time_rate": 0.5666666666666667,
+          "rule": "min_slack",
+          "total_tardiness_min": 3414.77036395889,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-high_load-000009-00",
+          "makespan_min": 486.1688859711221,
+          "on_time_rate": 0.5333333333333333,
+          "rule": "min_slack",
+          "total_tardiness_min": 1154.6813944460014,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-high_load-000010-00",
+          "makespan_min": 531.8670430051396,
+          "on_time_rate": 0.75,
+          "rule": "min_slack",
+          "total_tardiness_min": 441.7813716579534,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-high_load-000011-00",
+          "makespan_min": 515.005797924837,
+          "on_time_rate": 0.9833333333333333,
+          "rule": "min_slack",
+          "total_tardiness_min": 9.663799032614293,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-high_load-000012-00",
+          "makespan_min": 504.0351877425717,
+          "on_time_rate": 0.7166666666666667,
+          "rule": "min_slack",
+          "total_tardiness_min": 416.08543514927436,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-high_load-000013-00",
+          "makespan_min": 484.2332570595501,
+          "on_time_rate": 0.5666666666666667,
+          "rule": "min_slack",
+          "total_tardiness_min": 2567.253215048643,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-high_load-000014-00",
+          "makespan_min": 536.4198101047546,
+          "on_time_rate": 0.7833333333333333,
+          "rule": "min_slack",
+          "total_tardiness_min": 695.7242910566525,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-high_load-000015-00",
+          "makespan_min": 459.7090694276517,
+          "on_time_rate": 0.4666666666666667,
+          "rule": "min_slack",
+          "total_tardiness_min": 2237.507391446066,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-regular-000000-00",
+          "makespan_min": 345.47136311780764,
+          "on_time_rate": 1.0,
+          "rule": "min_slack",
+          "total_tardiness_min": 0.0,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-regular-000001-00",
+          "makespan_min": 310.1130880985624,
+          "on_time_rate": 1.0,
+          "rule": "min_slack",
+          "total_tardiness_min": 0.0,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-regular-000002-00",
+          "makespan_min": 338.43841261938366,
+          "on_time_rate": 0.5666666666666667,
+          "rule": "min_slack",
+          "total_tardiness_min": 1359.9119972800138,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-regular-000003-00",
+          "makespan_min": 358.37320236183865,
+          "on_time_rate": 0.9833333333333333,
+          "rule": "min_slack",
+          "total_tardiness_min": 2.2890437149385434,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-regular-000004-00",
+          "makespan_min": 335.4384710565868,
+          "on_time_rate": 1.0,
+          "rule": "min_slack",
+          "total_tardiness_min": 0.0,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-regular-000005-00",
+          "makespan_min": 336.72052135053735,
+          "on_time_rate": 0.95,
+          "rule": "min_slack",
+          "total_tardiness_min": 104.19057282666338,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-regular-000006-00",
+          "makespan_min": 357.5255414821592,
+          "on_time_rate": 0.8833333333333333,
+          "rule": "min_slack",
+          "total_tardiness_min": 164.25346267190767,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-regular-000007-00",
+          "makespan_min": 335.4479421692907,
+          "on_time_rate": 0.95,
+          "rule": "min_slack",
+          "total_tardiness_min": 3.295765470042909,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-regular-000008-00",
+          "makespan_min": 334.7235991875933,
+          "on_time_rate": 0.9833333333333333,
+          "rule": "min_slack",
+          "total_tardiness_min": 13.94077572825168,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-regular-000009-00",
+          "makespan_min": 337.66646311839645,
+          "on_time_rate": 1.0,
+          "rule": "min_slack",
+          "total_tardiness_min": 0.0,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-regular-000010-00",
+          "makespan_min": 353.5069749517111,
+          "on_time_rate": 1.0,
+          "rule": "min_slack",
+          "total_tardiness_min": 0.0,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-regular-000011-00",
+          "makespan_min": 304.82996016461095,
+          "on_time_rate": 1.0,
+          "rule": "min_slack",
+          "total_tardiness_min": 0.0,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-regular-000012-00",
+          "makespan_min": 308.8340787801851,
+          "on_time_rate": 0.9666666666666667,
+          "rule": "min_slack",
+          "total_tardiness_min": 20.96878489007773,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-regular-000013-00",
+          "makespan_min": 347.56786142292106,
+          "on_time_rate": 1.0,
+          "rule": "min_slack",
+          "total_tardiness_min": 0.0,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-regular-000014-00",
+          "makespan_min": 307.377346009536,
+          "on_time_rate": 0.9333333333333333,
+          "rule": "min_slack",
+          "total_tardiness_min": 68.80843145385785,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-regular-000015-00",
+          "makespan_min": 334.0205166539056,
+          "on_time_rate": 1.0,
+          "rule": "min_slack",
+          "total_tardiness_min": 0.0,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-regular-000016-00",
+          "makespan_min": 326.5396736117725,
+          "on_time_rate": 1.0,
+          "rule": "min_slack",
+          "total_tardiness_min": 0.0,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-urgent-000000-00",
+          "makespan_min": 340.0004781484956,
+          "on_time_rate": 0.6,
+          "rule": "min_slack",
+          "total_tardiness_min": 1486.4823020294357,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-urgent-000001-00",
+          "makespan_min": 337.9525925100169,
+          "on_time_rate": 0.48333333333333334,
+          "rule": "min_slack",
+          "total_tardiness_min": 1996.1307391950377,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-urgent-000002-00",
+          "makespan_min": 337.45352346998345,
+          "on_time_rate": 0.5666666666666667,
+          "rule": "min_slack",
+          "total_tardiness_min": 714.5076915373636,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-urgent-000003-00",
+          "makespan_min": 340.44122845964694,
+          "on_time_rate": 0.5833333333333334,
+          "rule": "min_slack",
+          "total_tardiness_min": 1873.0088369037926,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-urgent-000004-00",
+          "makespan_min": 340.0696645201329,
+          "on_time_rate": 0.6,
+          "rule": "min_slack",
+          "total_tardiness_min": 1296.3856557891602,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-urgent-000005-00",
+          "makespan_min": 331.457705520996,
+          "on_time_rate": 0.5833333333333334,
+          "rule": "min_slack",
+          "total_tardiness_min": 2297.2367150753707,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-urgent-000006-00",
+          "makespan_min": 341.4999908794597,
+          "on_time_rate": 0.7,
+          "rule": "min_slack",
+          "total_tardiness_min": 360.9522110320582,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-urgent-000007-00",
+          "makespan_min": 337.4075453503666,
+          "on_time_rate": 0.5833333333333334,
+          "rule": "min_slack",
+          "total_tardiness_min": 1007.5433782089141,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-urgent-000008-00",
+          "makespan_min": 337.0404510231826,
+          "on_time_rate": 0.4,
+          "rule": "min_slack",
+          "total_tardiness_min": 2317.1926280784924,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-urgent-000009-00",
+          "makespan_min": 365.0381512460262,
+          "on_time_rate": 0.9166666666666666,
+          "rule": "min_slack",
+          "total_tardiness_min": 108.1911665135118,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-urgent-000010-00",
+          "makespan_min": 344.09008017339306,
+          "on_time_rate": 0.7666666666666667,
+          "rule": "min_slack",
+          "total_tardiness_min": 219.2631650244571,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-urgent-000011-00",
+          "makespan_min": 315.4575461969886,
+          "on_time_rate": 0.8333333333333334,
+          "rule": "min_slack",
+          "total_tardiness_min": 266.16382495631984,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-urgent-000012-00",
+          "makespan_min": 329.2305662628978,
+          "on_time_rate": 0.45,
+          "rule": "min_slack",
+          "total_tardiness_min": 2069.527165475589,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-urgent-000013-00",
+          "makespan_min": 364.3897678036047,
+          "on_time_rate": 0.5,
+          "rule": "min_slack",
+          "total_tardiness_min": 2002.7885005890982,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-urgent-000014-00",
+          "makespan_min": 310.27206351532595,
+          "on_time_rate": 0.4,
+          "rule": "min_slack",
+          "total_tardiness_min": 1439.9121634277997,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-urgent-000015-00",
+          "makespan_min": 328.78381081280696,
+          "on_time_rate": 0.6833333333333333,
+          "rule": "min_slack",
+          "total_tardiness_min": 936.4637762331408,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-60-urgent-000016-00",
+          "makespan_min": 353.666510371919,
+          "on_time_rate": 0.4666666666666667,
+          "rule": "min_slack",
+          "total_tardiness_min": 2631.0005319411594,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-high_load-000000-00",
+          "makespan_min": 678.5264324175912,
+          "on_time_rate": 0.4,
+          "rule": "min_slack",
+          "total_tardiness_min": 4730.3482923339425,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-high_load-000001-00",
+          "makespan_min": 665.7495494225622,
+          "on_time_rate": 0.5125,
+          "rule": "min_slack",
+          "total_tardiness_min": 5973.992843011869,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-high_load-000002-00",
+          "makespan_min": 623.0082064902889,
+          "on_time_rate": 0.375,
+          "rule": "min_slack",
+          "total_tardiness_min": 5396.336970567933,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-high_load-000003-00",
+          "makespan_min": 688.1601069994982,
+          "on_time_rate": 0.5375,
+          "rule": "min_slack",
+          "total_tardiness_min": 4829.735328456709,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-high_load-000004-00",
+          "makespan_min": 617.5306739420192,
+          "on_time_rate": 0.5,
+          "rule": "min_slack",
+          "total_tardiness_min": 4886.455710398017,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-high_load-000005-00",
+          "makespan_min": 652.9624487176804,
+          "on_time_rate": 0.35,
+          "rule": "min_slack",
+          "total_tardiness_min": 6173.100413505894,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-high_load-000006-00",
+          "makespan_min": 656.4311587960344,
+          "on_time_rate": 0.5375,
+          "rule": "min_slack",
+          "total_tardiness_min": 2691.6012938135955,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-high_load-000007-00",
+          "makespan_min": 657.1531179125826,
+          "on_time_rate": 0.4375,
+          "rule": "min_slack",
+          "total_tardiness_min": 5859.757345466382,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-high_load-000008-00",
+          "makespan_min": 653.5933600124057,
+          "on_time_rate": 0.5125,
+          "rule": "min_slack",
+          "total_tardiness_min": 5718.58940802251,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-high_load-000009-00",
+          "makespan_min": 673.2259379558715,
+          "on_time_rate": 0.5875,
+          "rule": "min_slack",
+          "total_tardiness_min": 5365.445061015269,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-high_load-000010-00",
+          "makespan_min": 635.8026814444055,
+          "on_time_rate": 0.475,
+          "rule": "min_slack",
+          "total_tardiness_min": 6713.803793236498,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-high_load-000011-00",
+          "makespan_min": 659.2448713137153,
+          "on_time_rate": 0.45,
+          "rule": "min_slack",
+          "total_tardiness_min": 2374.758868783721,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-high_load-000012-00",
+          "makespan_min": 658.1291495341303,
+          "on_time_rate": 0.5,
+          "rule": "min_slack",
+          "total_tardiness_min": 4591.919945248708,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-high_load-000013-00",
+          "makespan_min": 701.6600869473356,
+          "on_time_rate": 0.475,
+          "rule": "min_slack",
+          "total_tardiness_min": 9022.238585821098,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-high_load-000014-00",
+          "makespan_min": 669.5107748863995,
+          "on_time_rate": 0.35,
+          "rule": "min_slack",
+          "total_tardiness_min": 6816.757083863702,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-high_load-000015-00",
+          "makespan_min": 648.7963827799452,
+          "on_time_rate": 0.675,
+          "rule": "min_slack",
+          "total_tardiness_min": 1190.1979542024667,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-high_load-000016-00",
+          "makespan_min": 619.8017957087491,
+          "on_time_rate": 0.5,
+          "rule": "min_slack",
+          "total_tardiness_min": 2259.2769633403086,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-regular-000000-00",
+          "makespan_min": 481.1381992743877,
+          "on_time_rate": 0.825,
+          "rule": "min_slack",
+          "total_tardiness_min": 274.27664763040787,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-regular-000001-00",
+          "makespan_min": 440.21095660695886,
+          "on_time_rate": 0.85,
+          "rule": "min_slack",
+          "total_tardiness_min": 327.1771823178268,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-regular-000002-00",
+          "makespan_min": 442.84386401378566,
+          "on_time_rate": 0.8125,
+          "rule": "min_slack",
+          "total_tardiness_min": 328.37925972937035,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-regular-000003-00",
+          "makespan_min": 480.2084391782449,
+          "on_time_rate": 0.5375,
+          "rule": "min_slack",
+          "total_tardiness_min": 2212.4467038176053,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-regular-000004-00",
+          "makespan_min": 452.49091066340765,
+          "on_time_rate": 0.6125,
+          "rule": "min_slack",
+          "total_tardiness_min": 1108.197641718889,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-regular-000005-00",
+          "makespan_min": 483.60398035976027,
+          "on_time_rate": 0.975,
+          "rule": "min_slack",
+          "total_tardiness_min": 17.286824387678564,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-regular-000006-00",
+          "makespan_min": 456.3995403321952,
+          "on_time_rate": 0.7,
+          "rule": "min_slack",
+          "total_tardiness_min": 487.7347551403018,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-regular-000007-00",
+          "makespan_min": 434.2023287953799,
+          "on_time_rate": 0.6,
+          "rule": "min_slack",
+          "total_tardiness_min": 2229.8372057126116,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-regular-000008-00",
+          "makespan_min": 443.2008129012791,
+          "on_time_rate": 0.65,
+          "rule": "min_slack",
+          "total_tardiness_min": 861.9788827031518,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-regular-000009-00",
+          "makespan_min": 429.0546681094206,
+          "on_time_rate": 0.7125,
+          "rule": "min_slack",
+          "total_tardiness_min": 581.1528947406293,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-regular-000010-00",
+          "makespan_min": 443.9284241259149,
+          "on_time_rate": 0.6,
+          "rule": "min_slack",
+          "total_tardiness_min": 1685.4133244354994,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-regular-000011-00",
+          "makespan_min": 456.2659284521473,
+          "on_time_rate": 0.7875,
+          "rule": "min_slack",
+          "total_tardiness_min": 662.1019925070308,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-regular-000012-00",
+          "makespan_min": 456.32923620567743,
+          "on_time_rate": 0.5375,
+          "rule": "min_slack",
+          "total_tardiness_min": 2816.977381814318,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-regular-000013-00",
+          "makespan_min": 467.3422182430013,
+          "on_time_rate": 0.5875,
+          "rule": "min_slack",
+          "total_tardiness_min": 1839.4565029442829,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-regular-000014-00",
+          "makespan_min": 450.9647253534678,
+          "on_time_rate": 0.8,
+          "rule": "min_slack",
+          "total_tardiness_min": 368.94453119661466,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-regular-000015-00",
+          "makespan_min": 418.69029191410505,
+          "on_time_rate": 0.45,
+          "rule": "min_slack",
+          "total_tardiness_min": 1888.9158807754484,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-urgent-000000-00",
+          "makespan_min": 438.91335469415264,
+          "on_time_rate": 0.425,
+          "rule": "min_slack",
+          "total_tardiness_min": 4547.111989364459,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-urgent-000001-00",
+          "makespan_min": 441.9403059237212,
+          "on_time_rate": 0.4,
+          "rule": "min_slack",
+          "total_tardiness_min": 4136.290259409632,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-urgent-000002-00",
+          "makespan_min": 440.2937906624343,
+          "on_time_rate": 0.35,
+          "rule": "min_slack",
+          "total_tardiness_min": 5098.867184508682,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-urgent-000003-00",
+          "makespan_min": 435.41342400746004,
+          "on_time_rate": 0.425,
+          "rule": "min_slack",
+          "total_tardiness_min": 3688.8574048404607,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-urgent-000004-00",
+          "makespan_min": 465.62790847751137,
+          "on_time_rate": 0.6,
+          "rule": "min_slack",
+          "total_tardiness_min": 1094.9912947082553,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-urgent-000005-00",
+          "makespan_min": 467.3512795405881,
+          "on_time_rate": 0.475,
+          "rule": "min_slack",
+          "total_tardiness_min": 4068.015877743064,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-urgent-000006-00",
+          "makespan_min": 449.9889765017463,
+          "on_time_rate": 0.55,
+          "rule": "min_slack",
+          "total_tardiness_min": 2122.7900056287817,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-urgent-000007-00",
+          "makespan_min": 448.7642936665007,
+          "on_time_rate": 0.6125,
+          "rule": "min_slack",
+          "total_tardiness_min": 1583.13946711069,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-urgent-000008-00",
+          "makespan_min": 422.9135323243993,
+          "on_time_rate": 0.4,
+          "rule": "min_slack",
+          "total_tardiness_min": 3802.42048391776,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-urgent-000009-00",
+          "makespan_min": 406.9104836728919,
+          "on_time_rate": 0.3625,
+          "rule": "min_slack",
+          "total_tardiness_min": 4139.524007000067,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-urgent-000010-00",
+          "makespan_min": 467.3793235170349,
+          "on_time_rate": 0.425,
+          "rule": "min_slack",
+          "total_tardiness_min": 4094.5679689401195,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-urgent-000011-00",
+          "makespan_min": 427.2262667028864,
+          "on_time_rate": 0.625,
+          "rule": "min_slack",
+          "total_tardiness_min": 1496.2300787598633,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-urgent-000012-00",
+          "makespan_min": 442.5418428261395,
+          "on_time_rate": 0.325,
+          "rule": "min_slack",
+          "total_tardiness_min": 5325.785893591173,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-urgent-000013-00",
+          "makespan_min": 445.6722391061038,
+          "on_time_rate": 0.4375,
+          "rule": "min_slack",
+          "total_tardiness_min": 3819.3571404549657,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-urgent-000014-00",
+          "makespan_min": 425.6907741538568,
+          "on_time_rate": 0.375,
+          "rule": "min_slack",
+          "total_tardiness_min": 3585.4572503378863,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-urgent-000015-00",
+          "makespan_min": 444.52054351804475,
+          "on_time_rate": 0.4375,
+          "rule": "min_slack",
+          "total_tardiness_min": 3423.0525721777594,
+          "within_720": true
+        },
+        {
+          "completed": true,
+          "instance_id": "v32-development-80-urgent-000016-00",
+          "makespan_min": 461.1043226483463,
+          "on_time_rate": 0.875,
+          "rule": "min_slack",
+          "total_tardiness_min": 184.29324587582323,
+          "within_720": true
+        }
+      ],
+      "within_720_rate": 1.0
+    }
+  },
+  "selected_update": 120,
+  "selection_subset_mean_tardiness_min": 3049.670525896531,
+  "test_read": false
+}

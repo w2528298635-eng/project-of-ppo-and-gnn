@@ -1,0 +1,7 @@
+{
+  "best_subset_mean_tardiness_min": 3049.670525896531,
+  "best_update": 120,
+  "evaluated_update": 190,
+  "latest_subset_mean_tardiness_min": 3088.8431213286467,
+  "selection_days": 18
+}

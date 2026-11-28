@@ -1,0 +1,9 @@
+extends: base.yaml
+curriculum:
+  - {name: overfit10, sizes: [10], max_updates: 200, episodes_per_update: 4}
+  - {name: stable50, sizes: [50], max_updates: 800, episodes_per_update: 4}
+  - {name: mixed, sizes: [50, 100, 200], max_updates: 2500, episodes_per_update: 4}
+  - {name: full_days, sizes: [full], max_updates: 500, episodes_per_update: 1}
+evaluation:
+  every_updates: 25
+  early_stop_patience_evaluations: 8

@@ -1,0 +1,2 @@
+scheduler attempt started=2026-11-22T17:19:20.6199603Z host_pid=17896
+scheduler attempt ended=2026-11-22T17:55:28.6268227Z actual_pid=14972 exit_code=-1 stdout=D:\vehicle_task_rl_v2_runtime\runs\ppo_v32_counterfactual_durable_20261123_001_attempt_20261122T171920651Z.stdout.log stderr=D:\vehicle_task_rl_v2_runtime\runs\ppo_v32_counterfactual_durable_20261123_001_attempt_20261122T171920651Z.stderr.log

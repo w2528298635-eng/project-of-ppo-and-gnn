@@ -1,0 +1,39 @@
+extends: base.yaml
+paths:
+  processed_dir: data/synthetic/real_templates_v1
+  results_dir: results/real_template_v1_20261004
+  checkpoints_dir: checkpoints/real_template_v1_20261004
+experiment:
+  seed: 20261004
+  vehicle_count: 47
+  action_time_features: true
+  balance_lambda: 0
+ppo:
+  learning_rate: 0.0001
+  minibatch_size: 8
+  optimization_epochs: 4
+  target_kl: 0.02
+  value_loss: mse
+runtime:
+  checkpoint_every_updates: 5
+  max_stage_wall_hours: 4
+  early_stop_patience_evaluations: 8
+evaluation:
+  every_updates: 20
+improvement:
+  pretrain_epochs: 12
+  pretrain_learning_rate: 0.0003
+  pretrain_examples_per_day: 16
+  pretrain_evaluate_every: 3
+  total_updates: 200
+  episodes_per_update: 4
+  reward_scale_min: 1000
+  refresh_every_updates: 25
+  refresh_days: 3
+  refresh_samples: 8
+  refresh_imitation_epochs: 1
+  refresh_examples_per_day: 16
+  final_learning_rate: 0.00003
+  final_entropy_coefficient: 0.001
+  final_samples: 8
+  cpu_threads: 2

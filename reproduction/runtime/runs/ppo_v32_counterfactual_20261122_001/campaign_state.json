@@ -1,0 +1,8 @@
+{
+  "confirmation_read": false,
+  "dataset_manifest_sha256": "2ade5980527aa068f0d8ff437dbe26ee6666939c8dcc3f612539ca0a32316e0d",
+  "elapsed_seconds": 0.0,
+  "started_utc": "2026-11-22T13:05:30.796361+00:00",
+  "status": "running",
+  "test_read": false
+}

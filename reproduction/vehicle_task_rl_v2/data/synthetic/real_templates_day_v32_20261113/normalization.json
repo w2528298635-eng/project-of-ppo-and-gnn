@@ -1,0 +1,42 @@
+{
+  "continuous_mean": {
+    "due_min": 246.46322916666662,
+    "empty_travel_min": 9.299229735188296,
+    "latitude": 31.343036224088667,
+    "load_min": 21.687183333333323,
+    "loaded_travel_min": 9.551465524379761,
+    "longitude": 121.63067402111821,
+    "minimum_tonnage": 5.192140520833332,
+    "unload_min": 21.683874999999976,
+    "vehicle_available": 719.7600799733423,
+    "vehicle_tonnage": 6.33249467776272,
+    "vehicle_workload": 719.7600799733423
+  },
+  "continuous_std": {
+    "due_min": 117.90742794485992,
+    "empty_travel_min": 4.756230264636637,
+    "latitude": 0.003189926249357643,
+    "load_min": 7.909657856046748,
+    "loaded_travel_min": 4.278166613700575,
+    "longitude": 0.004587939687763783,
+    "minimum_tonnage": 2.5153345592054093,
+    "unload_min": 7.919643193838226,
+    "vehicle_available": 13.14096105977073,
+    "vehicle_tonnage": 2.5686161033888326,
+    "vehicle_workload": 13.14096105977073
+  },
+  "fit_day_count": 3000,
+  "fit_split": "train",
+  "task_types": [
+    "卡车运输",
+    "大型邮轮厂内物流配送",
+    "民海船用物资配送",
+    "生产物流",
+    "非船配合"
+  ],
+  "vehicle_categories": [
+    "叉车",
+    "牵引车",
+    "货车"
+  ]
+}

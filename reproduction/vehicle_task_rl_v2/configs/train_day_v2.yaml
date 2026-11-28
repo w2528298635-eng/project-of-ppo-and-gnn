@@ -1,0 +1,38 @@
+extends: base.yaml
+paths:
+  processed_dir: data/synthetic/real_templates_day_v2
+  results_dir: results/real_template_day_v2_20261005
+  checkpoints_dir: checkpoints/real_template_day_v2_20261005
+experiment:
+  seed: 20261005
+  vehicle_count: 16
+  action_time_features: true
+  balance_lambda: 0
+ppo:
+  learning_rate: 0.00003
+  minibatch_size: 32
+  optimization_epochs: 4
+  target_kl: 0.02
+  gamma: 1
+  gae_lambda: 0.95
+  clip_ratio: 0.2
+  entropy_coefficient: 0.01
+  value_coefficient: 0.5
+  max_grad_norm: 0.5
+runtime:
+  checkpoint_every_updates: 1
+  max_stage_wall_hours: 4
+  early_stop_patience_evaluations: 8
+evaluation:
+  every_updates: 10
+improvement:
+  day_data_config: C:/Users/Administrator/Documents/Codex/2026-09-21/new-chat/vehicle_task_rl_v2/configs/synthetic_day_v2.yaml
+  pretrain_epochs: 8
+  pretrain_learning_rate: 0.0001
+  total_updates: 200
+  episodes_per_update: 4
+  reward_scale_min: 1791.9045708233343
+  final_learning_rate: 0.00001
+  final_entropy_coefficient: 0.001
+  cpu_threads: 2
+  final_samples: 8

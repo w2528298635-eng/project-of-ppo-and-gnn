@@ -1,0 +1,45 @@
+{
+  "config": {
+    "advantage": "episode Monte-Carlo return minus rollout critic value; standardized over update",
+    "algorithm": "PPO with Monte-Carlo return-to-go advantages",
+    "cohorts_read": [
+      "train",
+      "development"
+    ],
+    "confirmation_read": false,
+    "effective_batch_transitions": 32,
+    "entropy_coefficient": 0.01,
+    "episodes_per_update": 4,
+    "epochs_per_update": 4,
+    "full_evaluation": "all 150 DEVELOPMENT days by default; compare paired with ECT, EDD, min_slack",
+    "gamma": 1.0,
+    "gradient_norm_clip": 0.5,
+    "graph_layers": 2,
+    "hidden_size": 128,
+    "initialization": "fresh random; no BC, heuristic demonstrations, or prior checkpoint",
+    "learning_rate": 3e-05,
+    "microbatch_transitions": 2,
+    "policy_clip": 0.2,
+    "reward": "negative step tardiness / 720; balance penalty disabled",
+    "seed": 20261113,
+    "selection_metric": "mean total tardiness on fixed 18-day stratified DEVELOPMENT subset",
+    "target_complete_categorical_kl": 0.02,
+    "test_read": false,
+    "value_coefficient": 0.5
+  },
+  "data": {
+    "confirmation_contents_loaded": false,
+    "dataset_root": "data\\synthetic\\real_templates_day_v32_20261113",
+    "development_days_loaded": 150,
+    "development_selection_days": 18,
+    "manifest_sha256": "2ade5980527aa068f0d8ff437dbe26ee6666939c8dcc3f612539ca0a32316e0d",
+    "normalization_sha256": "ea09565f652f1377011d67be9a3275cc7be6c1aa648b1e6c32ff842c367781b1",
+    "test_contents_loaded": false,
+    "train_days_loaded": 3000
+  },
+  "device": "cuda",
+  "evaluation_every": 10,
+  "final_evaluation_days": 150,
+  "max_updates": 200,
+  "max_wall_hours": 4.0
+}

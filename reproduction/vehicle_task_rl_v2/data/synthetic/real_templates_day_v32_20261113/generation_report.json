@@ -1,0 +1,469 @@
+{
+  "cohorts": {
+    "confirmation": {
+      "count": 150,
+      "intensity_counts": {
+        "100/high_load/0.50": 17,
+        "100/regular/1.00": 17,
+        "100/urgent/1.00": 16,
+        "60/high_load/1.00": 16,
+        "60/regular/1.00": 17,
+        "60/urgent/1.00": 17,
+        "80/high_load/1.00": 17,
+        "80/regular/1.00": 16,
+        "80/urgent/1.00": 17
+      },
+      "reference_rules_by_layer": {
+        "100/high_load/ect": {
+          "days": 17,
+          "mean_total_tardiness_min": 6725.502908568692,
+          "within_720": 17
+        },
+        "100/high_load/edd": {
+          "days": 17,
+          "mean_total_tardiness_min": 4955.373977461774,
+          "within_720": 17
+        },
+        "100/high_load/min_slack": {
+          "days": 17,
+          "mean_total_tardiness_min": 5475.959339923989,
+          "within_720": 17
+        },
+        "100/regular/ect": {
+          "days": 17,
+          "mean_total_tardiness_min": 4598.522634420751,
+          "within_720": 17
+        },
+        "100/regular/edd": {
+          "days": 17,
+          "mean_total_tardiness_min": 2096.7177791592276,
+          "within_720": 17
+        },
+        "100/regular/min_slack": {
+          "days": 17,
+          "mean_total_tardiness_min": 2402.8419520346683,
+          "within_720": 17
+        },
+        "100/urgent/ect": {
+          "days": 16,
+          "mean_total_tardiness_min": 8415.244895442567,
+          "within_720": 16
+        },
+        "100/urgent/edd": {
+          "days": 16,
+          "mean_total_tardiness_min": 7688.759552307959,
+          "within_720": 16
+        },
+        "100/urgent/min_slack": {
+          "days": 16,
+          "mean_total_tardiness_min": 8427.473635286478,
+          "within_720": 16
+        },
+        "60/high_load/ect": {
+          "days": 16,
+          "mean_total_tardiness_min": 2341.9990315310247,
+          "within_720": 16
+        },
+        "60/high_load/edd": {
+          "days": 16,
+          "mean_total_tardiness_min": 971.0345220900556,
+          "within_720": 16
+        },
+        "60/high_load/min_slack": {
+          "days": 16,
+          "mean_total_tardiness_min": 1095.3667722082128,
+          "within_720": 16
+        },
+        "60/regular/ect": {
+          "days": 17,
+          "mean_total_tardiness_min": 892.5483509521198,
+          "within_720": 17
+        },
+        "60/regular/edd": {
+          "days": 17,
+          "mean_total_tardiness_min": 104.90502590302452,
+          "within_720": 17
+        },
+        "60/regular/min_slack": {
+          "days": 17,
+          "mean_total_tardiness_min": 121.17842775957537,
+          "within_720": 17
+        },
+        "60/urgent/ect": {
+          "days": 17,
+          "mean_total_tardiness_min": 1643.3856620142342,
+          "within_720": 17
+        },
+        "60/urgent/edd": {
+          "days": 17,
+          "mean_total_tardiness_min": 757.5056290564057,
+          "within_720": 17
+        },
+        "60/urgent/min_slack": {
+          "days": 17,
+          "mean_total_tardiness_min": 832.0429808259007,
+          "within_720": 17
+        },
+        "80/high_load/ect": {
+          "days": 17,
+          "mean_total_tardiness_min": 6180.918799333634,
+          "within_720": 17
+        },
+        "80/high_load/edd": {
+          "days": 17,
+          "mean_total_tardiness_min": 5195.926965127357,
+          "within_720": 16
+        },
+        "80/high_load/min_slack": {
+          "days": 17,
+          "mean_total_tardiness_min": 5689.2403169453955,
+          "within_720": 16
+        },
+        "80/regular/ect": {
+          "days": 16,
+          "mean_total_tardiness_min": 2392.680166449473,
+          "within_720": 16
+        },
+        "80/regular/edd": {
+          "days": 16,
+          "mean_total_tardiness_min": 860.8766287139033,
+          "within_720": 16
+        },
+        "80/regular/min_slack": {
+          "days": 16,
+          "mean_total_tardiness_min": 1045.7503404792005,
+          "within_720": 16
+        },
+        "80/urgent/ect": {
+          "days": 17,
+          "mean_total_tardiness_min": 4211.328916632483,
+          "within_720": 17
+        },
+        "80/urgent/edd": {
+          "days": 17,
+          "mean_total_tardiness_min": 3344.779511157028,
+          "within_720": 17
+        },
+        "80/urgent/min_slack": {
+          "days": 17,
+          "mean_total_tardiness_min": 3715.5464841296125,
+          "within_720": 17
+        }
+      }
+    },
+    "development": {
+      "count": 150,
+      "intensity_counts": {
+        "100/high_load/0.50": 17,
+        "100/regular/1.00": 17,
+        "100/urgent/1.00": 16,
+        "60/high_load/1.00": 16,
+        "60/regular/1.00": 17,
+        "60/urgent/1.00": 17,
+        "80/high_load/1.00": 17,
+        "80/regular/1.00": 16,
+        "80/urgent/1.00": 17
+      },
+      "reference_rules_by_layer": {
+        "100/high_load/ect": {
+          "days": 17,
+          "mean_total_tardiness_min": 7581.156887311791,
+          "within_720": 17
+        },
+        "100/high_load/edd": {
+          "days": 17,
+          "mean_total_tardiness_min": 6102.575108714354,
+          "within_720": 17
+        },
+        "100/high_load/min_slack": {
+          "days": 17,
+          "mean_total_tardiness_min": 6713.828806426876,
+          "within_720": 17
+        },
+        "100/regular/ect": {
+          "days": 17,
+          "mean_total_tardiness_min": 5109.186177444548,
+          "within_720": 17
+        },
+        "100/regular/edd": {
+          "days": 17,
+          "mean_total_tardiness_min": 2892.831137651696,
+          "within_720": 17
+        },
+        "100/regular/min_slack": {
+          "days": 17,
+          "mean_total_tardiness_min": 3227.704089540719,
+          "within_720": 17
+        },
+        "100/urgent/ect": {
+          "days": 16,
+          "mean_total_tardiness_min": 8154.483985275584,
+          "within_720": 16
+        },
+        "100/urgent/edd": {
+          "days": 16,
+          "mean_total_tardiness_min": 7496.410118319229,
+          "within_720": 16
+        },
+        "100/urgent/min_slack": {
+          "days": 16,
+          "mean_total_tardiness_min": 8273.351934274486,
+          "within_720": 16
+        },
+        "60/high_load/ect": {
+          "days": 16,
+          "mean_total_tardiness_min": 2543.966755744539,
+          "within_720": 16
+        },
+        "60/high_load/edd": {
+          "days": 16,
+          "mean_total_tardiness_min": 1248.4049675649887,
+          "within_720": 16
+        },
+        "60/high_load/min_slack": {
+          "days": 16,
+          "mean_total_tardiness_min": 1389.5936624301564,
+          "within_720": 16
+        },
+        "60/regular/ect": {
+          "days": 17,
+          "mean_total_tardiness_min": 844.249444539535,
+          "within_720": 17
+        },
+        "60/regular/edd": {
+          "days": 17,
+          "mean_total_tardiness_min": 92.96946540516628,
+          "within_720": 17
+        },
+        "60/regular/min_slack": {
+          "days": 17,
+          "mean_total_tardiness_min": 102.2152255315149,
+          "within_720": 17
+        },
+        "60/urgent/ect": {
+          "days": 17,
+          "mean_total_tardiness_min": 1929.0554560475991,
+          "within_720": 17
+        },
+        "60/urgent/edd": {
+          "days": 17,
+          "mean_total_tardiness_min": 1172.943098521633,
+          "within_720": 17
+        },
+        "60/urgent/min_slack": {
+          "days": 17,
+          "mean_total_tardiness_min": 1354.2794383535706,
+          "within_720": 17
+        },
+        "80/high_load/ect": {
+          "days": 17,
+          "mean_total_tardiness_min": 5930.789147433092,
+          "within_720": 17
+        },
+        "80/high_load/edd": {
+          "days": 17,
+          "mean_total_tardiness_min": 4466.517410241752,
+          "within_720": 17
+        },
+        "80/high_load/min_slack": {
+          "days": 17,
+          "mean_total_tardiness_min": 4976.13622712286,
+          "within_720": 17
+        },
+        "80/regular/ect": {
+          "days": 16,
+          "mean_total_tardiness_min": 2649.358203041232,
+          "within_720": 16
+        },
+        "80/regular/edd": {
+          "days": 16,
+          "mean_total_tardiness_min": 953.2240150328039,
+          "within_720": 16
+        },
+        "80/regular/min_slack": {
+          "days": 16,
+          "mean_total_tardiness_min": 1105.6423507232291,
+          "within_720": 16
+        },
+        "80/urgent/ect": {
+          "days": 17,
+          "mean_total_tardiness_min": 3998.0441185840646,
+          "within_720": 17
+        },
+        "80/urgent/edd": {
+          "days": 17,
+          "mean_total_tardiness_min": 3011.9805135696874,
+          "within_720": 17
+        },
+        "80/urgent/min_slack": {
+          "days": 17,
+          "mean_total_tardiness_min": 3306.5148308452613,
+          "within_720": 17
+        }
+      }
+    },
+    "train": {
+      "count": 3000,
+      "intensity_counts": {
+        "100/high_load/0.50": 334,
+        "100/regular/1.00": 333,
+        "100/urgent/1.00": 333,
+        "60/high_load/1.00": 333,
+        "60/regular/1.00": 334,
+        "60/urgent/1.00": 333,
+        "80/high_load/0.00": 2,
+        "80/high_load/0.75": 1,
+        "80/high_load/1.00": 330,
+        "80/regular/1.00": 333,
+        "80/urgent/1.00": 334
+      },
+      "reference_rules_by_layer": {
+        "100/high_load/ect": {
+          "days": 334,
+          "mean_total_tardiness_min": 7447.079198261557,
+          "within_720": 334
+        },
+        "100/high_load/edd": {
+          "days": 334,
+          "mean_total_tardiness_min": 5824.124549116535,
+          "within_720": 329
+        },
+        "100/high_load/min_slack": {
+          "days": 334,
+          "mean_total_tardiness_min": 6366.564276388347,
+          "within_720": 330
+        },
+        "100/regular/ect": {
+          "days": 333,
+          "mean_total_tardiness_min": 5184.956826956365,
+          "within_720": 333
+        },
+        "100/regular/edd": {
+          "days": 333,
+          "mean_total_tardiness_min": 3127.8444636028626,
+          "within_720": 333
+        },
+        "100/regular/min_slack": {
+          "days": 333,
+          "mean_total_tardiness_min": 3522.205068005084,
+          "within_720": 333
+        },
+        "100/urgent/ect": {
+          "days": 333,
+          "mean_total_tardiness_min": 8224.345296905665,
+          "within_720": 333
+        },
+        "100/urgent/edd": {
+          "days": 333,
+          "mean_total_tardiness_min": 7771.988646662408,
+          "within_720": 333
+        },
+        "100/urgent/min_slack": {
+          "days": 333,
+          "mean_total_tardiness_min": 8472.687069657195,
+          "within_720": 333
+        },
+        "60/high_load/ect": {
+          "days": 333,
+          "mean_total_tardiness_min": 2386.3731538840966,
+          "within_720": 333
+        },
+        "60/high_load/edd": {
+          "days": 333,
+          "mean_total_tardiness_min": 1150.4014558207257,
+          "within_720": 333
+        },
+        "60/high_load/min_slack": {
+          "days": 333,
+          "mean_total_tardiness_min": 1286.755061394438,
+          "within_720": 333
+        },
+        "60/regular/ect": {
+          "days": 334,
+          "mean_total_tardiness_min": 897.3047236832696,
+          "within_720": 334
+        },
+        "60/regular/edd": {
+          "days": 334,
+          "mean_total_tardiness_min": 112.67187441100576,
+          "within_720": 334
+        },
+        "60/regular/min_slack": {
+          "days": 334,
+          "mean_total_tardiness_min": 131.35530675068165,
+          "within_720": 334
+        },
+        "60/urgent/ect": {
+          "days": 333,
+          "mean_total_tardiness_min": 1594.1928237901263,
+          "within_720": 333
+        },
+        "60/urgent/edd": {
+          "days": 333,
+          "mean_total_tardiness_min": 851.29295082803,
+          "within_720": 333
+        },
+        "60/urgent/min_slack": {
+          "days": 333,
+          "mean_total_tardiness_min": 975.6215651536834,
+          "within_720": 333
+        },
+        "80/high_load/ect": {
+          "days": 333,
+          "mean_total_tardiness_min": 5773.543332853625,
+          "within_720": 330
+        },
+        "80/high_load/edd": {
+          "days": 333,
+          "mean_total_tardiness_min": 4415.379892085427,
+          "within_720": 332
+        },
+        "80/high_load/min_slack": {
+          "days": 333,
+          "mean_total_tardiness_min": 4801.047756212494,
+          "within_720": 331
+        },
+        "80/regular/ect": {
+          "days": 333,
+          "mean_total_tardiness_min": 2463.479897103571,
+          "within_720": 333
+        },
+        "80/regular/edd": {
+          "days": 333,
+          "mean_total_tardiness_min": 829.3221692028193,
+          "within_720": 333
+        },
+        "80/regular/min_slack": {
+          "days": 333,
+          "mean_total_tardiness_min": 978.3959648261701,
+          "within_720": 333
+        },
+        "80/urgent/ect": {
+          "days": 334,
+          "mean_total_tardiness_min": 4232.841757766931,
+          "within_720": 334
+        },
+        "80/urgent/edd": {
+          "days": 334,
+          "mean_total_tardiness_min": 3433.953979475644,
+          "within_720": 334
+        },
+        "80/urgent/min_slack": {
+          "days": 334,
+          "mean_total_tardiness_min": 3792.9857864127066,
+          "within_720": 334
+        }
+      }
+    }
+  },
+  "model_loaded_or_evaluated": false,
+  "non_test_day_count": 3300,
+  "source_v31_manifest_sha256": "e27c1107a14339c82bddf85a77ee5c0df768f8401ce38e5202f7f5730d3a53a0",
+  "test_generation": {
+    "attempt_count": 300,
+    "count": 300,
+    "old_test_used": false,
+    "test_rule_scores_persisted": false
+  },
+  "version": "day-v32-capacity-deadline-20261113"
+}

@@ -1,0 +1,44 @@
+{
+  "bundle_name": "project of ppo and gnn",
+  "created_utc": "2026-11-28T14:37:14.102810+00:00",
+  "purpose": "Audit/reproduce the completed V3.2 run using sealed existing data",
+  "main_run": "ppo_v32_counterfactual_durable_20261123_001",
+  "screening_evidence_run": "ppo_v32_counterfactual_20261122_001",
+  "original_git_head": null,
+  "original_tracked_status": "",
+  "git_head_status": "unresolvable_HEAD",
+  "git_head_diagnostic": "fatal: ambiguous argument 'HEAD': unknown revision or path not in the working tree.\nUse '--' to separate paths from revisions, like this:\n'git <command> [<revision>...] -- [<file>...]'",
+  "frozen_protocol_is_authoritative_over_git_history": true,
+  "main_source_files": 85,
+  "category_bytes_before_package_indexes": {
+    "README_复现与智能体交接.md": 18215,
+    "audit": 11755,
+    "environment": 1992,
+    "tools": 11684,
+    "vehicle_task_rl_v2": 345901692,
+    "historical_comparison": 23278546,
+    "runtime": 377760924
+  },
+  "category_file_counts_before_package_indexes": {
+    "README_复现与智能体交接.md": 1,
+    "audit": 2,
+    "environment": 4,
+    "tools": 2,
+    "vehicle_task_rl_v2": 7584,
+    "historical_comparison": 9,
+    "runtime": 46
+  },
+  "runtime_environment_binaries_included": false,
+  "upstream_v31_and_raw_business_sources_included": false,
+  "reserved_cohorts_copied_opaque": true,
+  "training_launched": false,
+  "excluded": [
+    ".git",
+    "virtual environments",
+    "caches",
+    "pytest temp trees",
+    "diagnostics replicas",
+    "other historical datasets/runs",
+    "raw external sources"
+  ]
+}

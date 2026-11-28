@@ -1,0 +1,17 @@
+{
+  "run": "critic_warmup_probe_20261006",
+  "config_path": "configs/critic_warmup_probe_20261006.json",
+  "results_dir": "results/critic_warmup_probe_20261006",
+  "checkpoints_dir": "checkpoints/critic_warmup_probe_20261006",
+  "cache_dir": "diagnostics/critic_warmup_probe_20261006/trajectories",
+  "snapshots_dir": "snapshots/critic_warmup_probe_20261006",
+  "parent_hash": "4f97e83239c3b13a4075bfa3c6c9b6e92fff3e97029ada83d998ad27757efeb3",
+  "parent_config_hash": "1769e58eb5e442a549a2d562d2806a1c544b6518674e99155cbddf65f3570736",
+  "data_hash": "b3cb4bc61882594bc714896aa253cfab47551c02fa3c8ea351fe3e08bbaa7d06",
+  "seed": 20261006,
+  "limit_seconds": 3600,
+  "epochs": 10,
+  "learning_rate": 0.00003,
+  "batch_size": 32,
+  "max_grad_norm": 0.5
+}

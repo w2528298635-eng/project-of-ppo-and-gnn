@@ -1,0 +1,24 @@
+project_root: C:/Users/Administrator/Documents/Codex/2026-09-21/new-chat/vehicle_task_rl_v2
+output: data/synthetic/real_templates_v1
+sources:
+  - C:/Users/Administrator/Desktop/外高桥/车辆分派记录10月.xls
+  - C:/Users/Administrator/Desktop/外高桥/车辆分派记录11月.xls
+  - C:/Users/Administrator/Desktop/外高桥/车辆分派记录12月.xls
+node_json: C:/Users/Administrator/Desktop/location-1(3).json
+paths_json: D:/pythonproject/bag/factory_paths.json
+parking_json: D:/pythonproject/bag/vehicle_parking.json
+vehicles_csv: data/processed/vehicles.csv
+seed: 20261004
+speed_kmh: 8
+projection_threshold_m: 500
+bbox_margin_m: 2000
+handling_ranges:
+  叉车: [10, 25]
+  货车: [15, 35]
+  牵引车: [20, 45]
+task_counts: [100, 150, 200]
+fleet_sizes: [24, 35, 47]
+due_pressures: [0.8, 1.0, 1.2]
+train_counts: [167, 166, 167]
+holdout_per_scale: 15
+minimum_templates_per_type: 10

@@ -1,0 +1,7 @@
+# Separately authorized PPO-only continuation; original configuration stays read-only.
+extends: train_day_v2.yaml
+paths:
+  results_dir: results/real_template_day_v2_ppo_20261006
+  checkpoints_dir: checkpoints/real_template_day_v2_ppo_20261006
+improvement:
+  pretrain_epochs: 0
