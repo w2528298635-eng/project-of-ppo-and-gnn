@@ -1,0 +1,42 @@
+{
+  "audit_date": "2026-11-29",
+  "files": {
+    "nodes": {
+      "path": "location-1(3).json",
+      "sha256": "a6d65b78bf1fe2eb84da9095397b469933aa5c1f0aa3179b3e3f6550c5a1a9ad",
+      "bytes": 129343,
+      "matches_v2_precheck": true
+    },
+    "roads": {
+      "path": "factory_paths.json",
+      "sha256": "6432cfd51c509b8780e44be85e3e6ecc97f350c433ad396c5b40f5d8b0d677cc",
+      "bytes": 6760,
+      "matches_v2_precheck": true
+    },
+    "parking": {
+      "path": "vehicle_parking.json",
+      "sha256": "992ef62391e4d1a559272f2b8fb599efad2e2d5281dbacfb68ea69a09976a406",
+      "bytes": 3288,
+      "matches_v2_precheck": true
+    }
+  },
+  "router_version": "edge_projection_undirected_v2_same_coordinate_zero",
+  "raw_counts": {
+    "location_groups": 82,
+    "edges": 42,
+    "rays": 3,
+    "virtual_nodes": 2,
+    "parking_spots": 3
+  },
+  "loaded_graph": {
+    "nodes": 39,
+    "edges": 45,
+    "connected_components": 1,
+    "directed": false,
+    "raw_edges_missing_from_graph": 0
+  },
+  "scope": "Read-only source authentication and graph construction; no model or instance evaluation",
+  "test_payloads_read": false,
+  "confirmation_payloads_read": false,
+  "frozen_reproduction_modified": false
+}

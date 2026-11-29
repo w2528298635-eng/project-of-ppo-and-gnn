@@ -9,6 +9,7 @@
 3. [模板文件](templates/)
 4. [原始分派记录](raw_dispatch/)：10 月、11 月、12 月三份 XLS，合计 35,589 条数据行。行数不是清洗后独立订单数。
 5. [来源与只读审计](provenance/)：原始文件哈希与旧模板构建时的封存记录逐项比对，TRAIN 车队统计仅打开 TRAIN 实例，未打开 TEST/confirmation 实例。
+6. [路网原始数据与计算说明](road_network/README.md)：地点坐标、道路连接、车辆停车区配置及对应代码入口，均与历史封存来源核对。
 
 三份原始文件的 SHA-256 和大小记录在 [TRAIN 审计文件](provenance/train_fleet_audit.json) 的 `raw_originals` 字段，原始封存对照见 [V2 precheck](provenance/v2_precheck.json)。完整新增材料的逐文件哈希见 [SHA256SUMS](SHA256SUMS.json)。
 

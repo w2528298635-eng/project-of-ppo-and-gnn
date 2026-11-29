@@ -1,0 +1,292 @@
+{
+  "json_source": "C:\\Users\\Administrator\\Desktop\\location-1(3).json",
+  "edges": [
+    {
+      "from": "路口测试/1",
+      "to": "路口测试/2",
+      "distance_m": 617.56,
+      "bidirectional": true
+    },
+    {
+      "from": "路口测试/2",
+      "to": "路口测试/3",
+      "distance_m": 260.05,
+      "bidirectional": true
+    },
+    {
+      "from": "路口测试/4",
+      "to": "管子中心/管子中心东",
+      "distance_m": 348.18,
+      "bidirectional": true
+    },
+    {
+      "from": "路口测试/4",
+      "to": "路口测试/5",
+      "distance_m": 157.28,
+      "bidirectional": true
+    },
+    {
+      "from": "路口测试/3",
+      "to": "路口测试/6",
+      "distance_m": 382.81,
+      "bidirectional": true
+    },
+    {
+      "from": "路口测试/5",
+      "to": "路口测试/6",
+      "distance_m": 608.01,
+      "bidirectional": true
+    },
+    {
+      "from": "路口测试/6",
+      "to": "路口测试/8",
+      "distance_m": 57.36,
+      "bidirectional": true
+    },
+    {
+      "from": "路口测试/8",
+      "to": "路口测试/10",
+      "distance_m": 77.62,
+      "bidirectional": true
+    },
+    {
+      "from": "路口测试/6",
+      "to": "路口测试/7",
+      "distance_m": 259.27,
+      "bidirectional": true
+    },
+    {
+      "from": "路口测试/7",
+      "to": "路口测试/9",
+      "distance_m": 66.63,
+      "bidirectional": true
+    },
+    {
+      "from": "路口测试/9",
+      "to": "路口测试/11",
+      "distance_m": 79.36,
+      "bidirectional": true
+    },
+    {
+      "from": "路口测试/8",
+      "to": "路口测试/9",
+      "distance_m": 266.27,
+      "bidirectional": true
+    },
+    {
+      "from": "路口测试/10",
+      "to": "路口测试/11",
+      "distance_m": 262.88,
+      "bidirectional": true
+    },
+    {
+      "from": "4号平台/1号工位",
+      "to": "路口测试/13",
+      "distance_m": 154.71,
+      "bidirectional": true
+    },
+    {
+      "from": "路口测试/13",
+      "to": "路口测试/14",
+      "distance_m": 307.16,
+      "bidirectional": true
+    },
+    {
+      "from": "路口测试/14",
+      "to": "路口测试/15",
+      "distance_m": 164.5,
+      "bidirectional": true
+    },
+    {
+      "from": "路口测试/15",
+      "to": "路口测试/16",
+      "distance_m": 136.12,
+      "bidirectional": true
+    },
+    {
+      "from": "路口测试/17",
+      "to": "路口测试/18",
+      "distance_m": 306.78,
+      "bidirectional": true
+    },
+    {
+      "from": "路口测试/18",
+      "to": "路口测试/19",
+      "distance_m": 154.93,
+      "bidirectional": true
+    },
+    {
+      "from": "路口测试/19",
+      "to": "路口测试/20",
+      "distance_m": 138.85,
+      "bidirectional": true
+    },
+    {
+      "from": "路口测试/16",
+      "to": "路口测试/20",
+      "distance_m": 494.69,
+      "bidirectional": true
+    },
+    {
+      "from": "路口测试/14",
+      "to": "路口测试/18",
+      "distance_m": 491.1,
+      "bidirectional": true
+    },
+    {
+      "from": "路口测试/15",
+      "to": "路口测试/19",
+      "distance_m": 491.71,
+      "bidirectional": true
+    },
+    {
+      "from": "路口测试/1",
+      "to": "虚拟交点/v3",
+      "distance_m": 268.66,
+      "bidirectional": true
+    },
+    {
+      "from": "虚拟交点/v3",
+      "to": "路口测试/4",
+      "distance_m": 221.77,
+      "bidirectional": true
+    },
+    {
+      "from": "路口测试/3",
+      "to": "虚拟交点/v3",
+      "distance_m": 611.58,
+      "bidirectional": true
+    },
+    {
+      "from": "1号平台/1号工位",
+      "to": "1号平台/8号工位",
+      "distance_m": 151.53,
+      "bidirectional": true
+    },
+    {
+      "from": "路口测试/5",
+      "to": "1号平台/8号工位",
+      "distance_m": 25.13,
+      "bidirectional": true
+    },
+    {
+      "from": "路口测试/12",
+      "to": "路口测试/16",
+      "distance_m": 175.88,
+      "bidirectional": true
+    },
+    {
+      "from": "路口测试/24",
+      "to": "路口测试/23",
+      "distance_m": 71.59,
+      "bidirectional": true
+    },
+    {
+      "from": "路口测试/23",
+      "to": "1号平台/1号工位",
+      "distance_m": 50.08,
+      "bidirectional": true
+    },
+    {
+      "from": "路口测试/26",
+      "to": "路口测试/25",
+      "distance_m": 69.69,
+      "bidirectional": true
+    },
+    {
+      "from": "路口测试/25",
+      "to": "4号平台/1号工位",
+      "distance_m": 40.18,
+      "bidirectional": true
+    },
+    {
+      "from": "路口测试/28",
+      "to": "路口测试/27",
+      "distance_m": 228.52,
+      "bidirectional": true
+    },
+    {
+      "from": "路口测试/30",
+      "to": "路口测试/29",
+      "distance_m": 231.36,
+      "bidirectional": true
+    },
+    {
+      "from": "路口测试/17",
+      "to": "路口测试/29",
+      "distance_m": 83.98,
+      "bidirectional": true
+    },
+    {
+      "from": "路口测试/13",
+      "to": "虚拟交点/v5",
+      "distance_m": 206.68,
+      "bidirectional": true
+    },
+    {
+      "from": "虚拟交点/v5",
+      "to": "路口测试/17",
+      "distance_m": 283.57,
+      "bidirectional": true
+    },
+    {
+      "from": "路口测试/27",
+      "to": "虚拟交点/v5",
+      "distance_m": 38.79,
+      "bidirectional": true
+    },
+    {
+      "from": "路口测试/10",
+      "to": "路口测试/12",
+      "distance_m": 96.97,
+      "bidirectional": true
+    },
+    {
+      "from": "路口测试/21",
+      "to": "路口测试/4",
+      "distance_m": 32.05,
+      "bidirectional": true
+    },
+    {
+      "from": "路口测试/22",
+      "to": "路口测试/21",
+      "distance_m": 253.01,
+      "bidirectional": true
+    }
+  ],
+  "rays": [
+    {
+      "from": "路口测试/3",
+      "bearing_deg": 209.0,
+      "length_m": 220.0,
+      "end_lon": 121.62379867669448,
+      "end_lat": 31.340644180054756
+    },
+    {
+      "from": "路口测试/16",
+      "bearing_deg": 209.0,
+      "length_m": 304.0,
+      "end_lon": 121.63068950721356,
+      "end_lat": 31.336601332118295
+    },
+    {
+      "from": "路口测试/12",
+      "bearing_deg": 28.0,
+      "length_m": 875.0,
+      "end_lon": 121.63490640418311,
+      "end_lat": 31.346641874421692
+    }
+  ],
+  "virtual_nodes": [
+    {
+      "node_id": "虚拟交点/v3",
+      "lon": 121.62798719052118,
+      "lat": 31.34720910759029
+    },
+    {
+      "node_id": "虚拟交点/v5",
+      "lon": 121.63715718576995,
+      "lat": 31.342894692262806
+    }
+  ]
+}
